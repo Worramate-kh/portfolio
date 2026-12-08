@@ -20,6 +20,8 @@
     .card-image-space{display:block;flex:none;width:100%;height:clamp(190px,21vw,275px);margin:18px 0 0}.card-image{display:block;position:absolute;top:76px;left:26px;width:calc(100% - 52px);height:clamp(190px,21vw,275px);object-fit:cover;background:#28282e;border-radius:10px;filter:saturate(.88);z-index:-1;transition:top .45s cubic-bezier(.2,.8,.2,1),left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1),height .45s cubic-bezier(.2,.8,.2,1),border-radius .45s,filter .45s}.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,17,.56),rgba(10,10,17,.72) 55%,rgba(10,10,17,.92));opacity:0;z-index:0;pointer-events:none;transition:opacity .4s}.card:hover::before{opacity:1}.card:hover .card-image{top:0;left:0;width:100%;height:100%;border-radius:0;filter:saturate(1.08)}.card-top,.card h3,.card details{position:relative;z-index:1}.card:hover h3,.card:hover .card-index,.card:hover .detail-body,.card:hover .detail-body strong,.card:hover .links a{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75)}.card:hover .card-top{z-index:1}
     #social-grid .card summary:after{content:"+"}#social-grid .card details[open] summary:after{content:"−"}
     #work-grid .card summary:after{content:none}#work-grid .card summary .article-arrow{font-size:21px;font-weight:400;line-height:1;color:inherit;text-decoration:none}#work-grid .card summary .article-arrow:hover{color:var(--sage)}#work-grid .card details[open] summary .article-arrow{display:none}#work-grid .card details[open] summary:after{content:"−"}
+    .see-more-card{cursor:pointer;position:relative;border-color:var(--line)}.see-more-card .card-top,.see-more-card .card-image,.see-more-card h3,.see-more-card details{opacity:.35;filter:grayscale(35%);pointer-events:none;transition:opacity .35s,filter .35s}.see-more-card:hover .card-top,.see-more-card:hover .card-image,.see-more-card:hover h3,.see-more-card:hover details{opacity:.22;filter:grayscale(60%)}.see-more-overlay{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;background:rgba(19,19,22,.62);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);transition:background .3s}.see-more-card:hover .see-more-overlay{background:rgba(19,19,22,.74)}.see-more-card .see-more-count{font:800 11px "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.18em;color:var(--accent);margin-bottom:10px}.see-more-card .see-more-title{font:800 clamp(28px,3vw,38px)/1.1 "Manrope",sans-serif;letter-spacing:-.05em;color:#fff;margin:0 0 8px;text-shadow:0 2px 14px rgba(0,0,0,.6)}.see-more-card .see-more-sub{font-size:13px;color:#e4e4e7;margin:0 0 20px;max-width:230px;line-height:1.6}.see-more-card .see-more-btn{display:inline-flex;align-items:center;gap:8px;background:rgba(36,36,41,.9);border:1px solid var(--line);color:#fff;padding:11px 18px;border-radius:8px;font:800 11px "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:background .2s,color .2s,border-color .2s}.see-more-card:hover .see-more-btn{background:var(--sage);color:#131316;border-color:var(--sage)}
+    .archive-view{min-height:100vh;padding-top:48px;padding-bottom:96px;background:var(--paper)}.archive-view[hidden]{display:none}.archive-topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:36px;padding-bottom:20px;border-bottom:1px solid var(--line)}.back-btn{display:inline-flex;align-items:center;gap:10px;background:var(--white);border:1px solid var(--line);color:var(--ink);padding:12px 18px;border-radius:8px;font:800 11px "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;transition:background .2s,color .2s,border-color .2s}.back-btn:hover{background:var(--sage);color:#131316;border-color:var(--sage)}.archive-badge{font:700 12px "DM Sans",sans-serif;color:var(--soft)}
     .feature-section{background:#202025;color:#C9C8C7}.feature-section .section-number{color:#b5b6ff}.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.video-card{background:#34346d;color:#f0eff0;min-height:320px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;border-radius:18px;overflow:hidden}.video-card:nth-child(2){background:#39343c}.video-card .tag{align-self:start;background:var(--sage);color:#131316}.video-card h3{font:700 clamp(25px,3vw,39px)/1.35 "Noto Sans Thai",sans-serif;letter-spacing:-.05em;margin:0 0 25px}.video-card a{display:inline-flex;align-items:center;gap:8px;color:var(--sage);font-weight:800;font-size:12px;text-decoration:none;border-bottom:1px solid var(--sage);padding-bottom:7px;text-transform:uppercase}.video-card details{margin-top:22px}.video-card summary{cursor:pointer;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.video-card p{font:13px/1.8 "Noto Sans Thai",sans-serif;color:#f0eff0}
     .ai-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:32px;align-items:center;padding:clamp(24px,4vw,48px);background:#28282e;color:#f0eff0;border-radius:18px}.ai-symbol{height:190px;display:grid;place-items:center;border:1px solid #C9C8C755;border-radius:14px;font:800 clamp(75px,12vw,155px) "Manrope",sans-serif;letter-spacing:-.12em;color:var(--sage)}.ai-panel h3{font:800 clamp(28px,3.5vw,46px)/1.1 "Manrope",sans-serif;letter-spacing:-.06em;margin:0 0 20px}.ai-panel p{font:15px/1.9 "Noto Sans Thai",sans-serif;color:#f0eff0}
     .contact{background:#797CF7;color:#131316;border-top:0}.contact .section-number,.contact .eyebrow{color:#131316}.contact h2{font-size:clamp(48px,7vw,100px)}.contact-content{display:flex;justify-content:space-between;gap:30px;align-items:end}.contact-list{display:grid;gap:14px;margin-top:24px}.contact-list a,.contact-list span{font-size:clamp(16px,2vw,23px);font-weight:700;text-decoration:none;overflow-wrap:anywhere}.contact-list a:hover{text-decoration:underline}.contact-label{font-size:10px!important;text-transform:uppercase;letter-spacing:.18em;display:block;margin-bottom:5px;opacity:.8}.footer{background:#131316;color:#C9C8C7;padding:27px 0}.footer .wrap{display:flex;justify-content:space-between;gap:15px;font-size:12px}.footer a{text-decoration:none}
@@ -184,18 +186,57 @@
    </div>
   </footer>
 
+  <!-- Dedicated Full Article Archive Page -->
+  <section id="article-archive" class="archive-view" hidden aria-label="All Articles Archive">
+   <div class="wrap">
+    <div class="archive-topbar">
+     <button type="button" id="close-archive-btn" class="back-btn"><i data-lucide="arrow-left" aria-hidden="true"></i> Back to Portfolio</button>
+     <span id="archive-total-count" class="archive-badge"></span>
+    </div>
+    <div class="section-head">
+     <div>
+      <span class="section-number">01 / COMPLETE WRITING ARCHIVE</span>
+      <h2 style="font:800 clamp(40px,5.5vw,76px)/1.07 'Manrope',sans-serif;letter-spacing:-.075em;margin:16px 0 0">All Articles &amp; Blogs<span style="color:var(--accent)">.</span></h2>
+     </div>
+     <p class="section-note">รวมบทความและงานเขียนทั้งหมด แบ่งตามหมวดหมู่เพื่อเลือกอ่านได้ตามความสนใจ</p>
+    </div>
+    <div id="archive-filters" class="filters" aria-label="Filter all articles"></div>
+    <div id="archive-grid" class="grid"></div>
+   </div>
+  </section>
+
   <script>
 // Portfolio Data Arrays
 const work=[
-{category:"Wellness",title:"รีวิว BYO DEO PLUS ตัวช่วยเสริมความมั่นใจ เตรียมความพร้อม เสิร์ฟความสดชื่นในทุกกิจกรรม",concept:"หมดกังวลเรื่องกลิ่นกายและกลิ่นปาก! แนะนำ BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ตัวช่วยจัดการกลิ่นไม่พึงประสงค์ คืนความสดชื่นมั่นใจ ติดตามได้ที่ไทยรัฐช็อปปิ้ง",description:"ปัญหาเรื่องกลิ่นไม่พึงประสงค์ไม่ว่าจะเป็นกลิ่นกาย กลิ่นปาก หรือกลิ่นที่ทำให้รู้สึกไม่มั่นใจ เป็นอีกหนึ่งประเด็นที่ทำให้เรารู้สึกกังวลเมื่อต้องอยู่ใกล้คนอื่นๆ โดยปัญหาเหล่านี้สามารถดูแลได้อย่างง่ายดายด้วยอีกหนึ่งทางเลือกอย่าง BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ที่ช่วยในการเสริมความมั่นใจ เตรียมความพร้อมให้เราได้พบเจอผู้คนได้อย่างสดชื่น จะมีความน่าสนใจอย่างไร ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001108"]]},
-{category:"Wellness",title:"10 ชาเขียวญี่ปุ่นแบบซอง ยี่ห้อไหนดี 2025 หอมเข้มข้น เติมความสดชื่น ไม่มีน้ำตาล",concept:"ชาเขียว เป็นอีกหนึ่งทางเลือกเพื่อคนรักสุขภาพ ช่วยในการดูแลร่างกาย ตลอดจนการเพิ่มความสดชื่นให้กับร่างกาย แต่นอกจากนี้ชาเขียวยังช่วยอะไรได้อีก ติดตามได้ที่นี่",description:"ชาเขียวญี่ปุ่น ถือเป็นเครื่องดื่มอีกหนึ่งประเภทที่ได้รับความนิยมทั้งในกลุ่มคนรักชาเขียวและกลุ่มคนดูแลสุขภาพ ใครที่กำลังมองหาเครื่องดื่มยามว่างที่ช่วยเพิ่มความสดชื่นและดีต่อสุขภาพ การเลือกดื่มชาเขียวญี่ปุ่นเป็นอีกทางเลือกที่น่าสนใจอยู่ไม่น้อย",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000597"]]},
-{category:"Beauty",title:"รีวิวคุชชั่น Cathy Doll One Tap Cover Matte และ Cathy Doll Not Too Matte Slide ตบผิวเป๊ะ ลากผิวโกลว์",concept:"รีวิว 2 คุชชั่น Cathy Doll สูตรล่าสุด ตอบโจทย์ทั้งคนชอบผิวแมตต์และกึ่งแมตต์ ติดตามได้ที่นี่",description:"คุชชั่นถือเป็นบิวตี้ไอเทมที่ได้รับความนิยมเสมอมา เพราะให้การปกปิดผิวที่ดี ใช้งานง่าย ประหยัดเวลาและพกพาได้สะดวก ปัจจุบันมีให้เลือกหลายยี่ห้อและหลายสูตร โดยในบทความนี้ไทยรัฐช็อปปิ้งขอหยิบเอาคุชชั่น Cathy Doll 2 สูตรล่าสุดอย่าง Cathy Doll One Tap Cover Matte Cushion และ Cathy Doll Not Too Matte Slide Cushion มารีวิวกันแบบเจาะลึก จะมีอะไรน่าสนใจบ้าง ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/beauty-and-personal-care/1000779"]]},
-{category:"Beauty",title:"AHA BHA คืออะไร ตัวช่วยผลัดเซลล์ผิว เผยผิวดูกระจ่างใส พร้อมแนะนำ 10 สกินแคร์น่าซื้อ",concept:"ช่วงที่ผ่านมาเทรนด์การผลัดเซลล์ผิวด้วย AHA BHA ได้รับความสนใจเป็นอย่างมาก แต่บางคนอาจจะยังไม่รู้จักสารสำคัญเหล่านี้ดี บทความนี้จึงพาคนอ่านไปลงรายละเอียดเกี่ยวกับสารดังกล่าวกันให้มากขึ้น",description:"ปัญหาเรื่องรอยสิว ผิวหน้าไม่กระจ่างใส ดูไม่เรียบเนียน อาจเป็นอีกหนึ่งปัญหาที่กวนใจใครหลายคน โดยหนึ่งในวิธียอดนิยมที่ช่วยดูแลปัญหาเหล่านี้นั้นคือ “การผลัดเซลล์ผิว” หรือการขจัดเซลล์ผิวที่เสื่อมสภาพแล้ว เพื่อให้ผิวหน้ากลับมาดูกระจ่างใส สุขภาพดีอีกครั้ง ซึ่งสารสำคัญที่ช่วยในกระบวนการผลัดเซลล์ผิวเราอาจต้องพูดถึงสารอย่าง AHA และ BHA ที่มักผสมอยู่ในผลิตภัณฑ์ช่วยผลัดเซลล์ผิวต่างๆ แต่สารทั้งสองชนิดคืออะไร บทความนี้ไทยรัฐช็อปปิ้งรวบรวมมาให้แล้ว",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000611"]]},
-{category:"Wellness",title:"ไร้กังวลกลิ่นกาย! รู้จัก “สารสกัดลูกพลับญี่ปุ่น” ตัวช่วยเสริมความมั่นใจ จัดการปัญหากลิ่นไม่พึงประสงค์",concept:"บทความเน้นสร้างความรู้ความเข้าใจเกี่ยวกับการ “สารสกัดลูกพลับญี่ปุ่น” ว่ามีประโยชน์อย่างไรบ้าง และมีความน่าสนใจ ตลอดจนผลงานวิจัยที่ช่วยสร้างคุณค่าให้สารสกัดนี้",description:"ปัญหาเรื่องกลิ่นกายไม่พึงประสงค์ กลิ่นปาก หรือกลิ่นแก่ เป็นอีกหนึ่งข้อกังวลใจของใครหลายๆ คน โดยเฉพาะคนที่ต้องพบปะผู้คนเป็นประจำอาจรู้สึกไม่สดชื่นและไม่มั่นใจได้ง่าย บทความนี้จะชวนทุกคนมาทำความเข้าใจว่าปัญหาเหล่านี้เกิดขึ้นได้อย่างไร",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001171"]]},
-{category:"Beauty",title:"เปิดเคล็ด(ไม่)ลับ ให้ผิวแลดูสวยและกระจ่างใสครบ 6 มิติ ไปกับ ‘Clarifique Pro-Solution’ จาก LANCÔME",concept:"โว้กบิวตี้พาเปิดไอเท็มชิ้นล่าสุดจาก LANCÔME พร้อมรังสรรค์ผิวหน้าให้เเลดูกระจ่างใสครบ 6 มิติ",description:"การมีผิวหน้าสุขภาพดี เป็นหนึ่งในเป้าหมายที่ใครหลายคนต่างต้องการพิชิต ทว่าเส้นทางแห่งการดูแลและการบำรุงเพื่อให้ได้ผิวหน้าที่พึงพอใจนั้นอาจไม่ง่ายดายนัก ไม่ว่าจะเป็นการต่อสู้กับมลภาวะที่ต้องพบเจอในแต่ละวัน การปรับเปลี่ยนไลฟ์สไตล์ที่อาจต้องใช้เวลา ตลอดจนการเลือกใช้สกินแคร์ที่ได้รับมาตรฐานและเหมาะกับผิวหน้าของเราอย่างแท้จริง ครั้งนี้โว้กบิวตี้เลยอาสาพาแฟนๆ ไปเปิดอีกหนึ่งเคล็ด(ไม่)ลับ ที่ช่วยเผยผิวหน้าที่เปล่งปลั่ง ดูสุขภาพดี ทั้งยังเพิ่มความกระจ่างใสครบทั้ง 6 มิติ กับ “Clarifique Pro-Solution” ไอเท็มชิ้นใหม่ล่าสุดจาก LANCÔME",links:[["Read Full Article","https://vogue.co.th/beauty/article/lancome-clarifique-pro-solution-6d-brightening"]]},
-{category:"Food",title:"#VogueFoodGuide เปิด 7 เมนูของว่างสุดคลีน เอาใจเหล่าคนรักการกินพร้อมสุขภาพที่ดี!",concept:"#VogueFoodGuide พบกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",description:"เทรนด์การรับประทานอาหารที่ยังคงมาเเรงเเละได้รับความนิยมในปัจจุบัน เราคงต้องยกให้ “อาหารคลีน” เป็นหนึ่งในลิสต์อันดับต้นๆ ของใครหลายคน โดยเฉพาะคนที่กำลังดูเเลรูปร่างให้เป็นไปตามความต้องการ การรับประทานอาหารคลีนที่ปราศจากสารปรุงเเต่งที่ไม่จำเป็นจึงเป็นทางเลือกที่น่าสนใจ เเละในครั้งนี้ #VoueFoodGuide จึงพาแฟนๆ และคนรักการกินมาลิ้มลองกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",links:[["Read Full Article","https://vogue.co.th/article/vogue-food-guide-clean-food"]]},
-{category:"Travel",title:"10 ที่เที่ยวเชียงใหม่ 2568 เที่ยวไหนดี รับลมหนาว สัมผัสธรรมชาติ กิจกรรมสนุก",concept:"รวมโลเคชั่นน่าเที่ยวในจังหวัดเชียงใหม่ ครบทุกสไตล์ ไม่ว่าจะเป็นการท่องเที่ยวเชิงวัฒนธรรม ธรรมชาติ วิถีชีวิต และอื่นๆ พร้อมแนะนำแพ็กเกจที่น่าสนใจ",description:"“เชียงใหม่” เป็นอีกหนึ่งหมุดหมายที่หลายคนมักเลือกเดินทางไปท่องเที่ยวโดยเฉพาะในช่วงท้ายปี เพราะมีลมหนาว ธรรมชาติ และกิจกรรมสนุกๆ มากมาย บทความนี้รวบรวม 10 ที่เที่ยวเชียงใหม่ สถานที่น่าเที่ยว กิจกรรมน่าสนใจ สัมผัสธรรมชาติ พร้อมแพ็กเกจท่องเที่ยวสุดคุ้มค่า",links:[["Read Full Article","https://www.thairath.co.th/shopping/travel/1000785"]]},
-{category:"Beauty",title:"10 แชมพูลดผมร่วง ยี่ห้อไหนดี 2025 บำรุงเส้นผมให้แข็งแรง กระตุ้นการงอกใหม่ของเส้นผม",concept:"แนะนำแชมพูลดผมร่วง ที่ตอบโจทย์กับปัญหาของกลุ่มคนที่มีปัญหาเรื่องผมขาดร่วง ไม่ว่าจะเกิดจากการโดนความร้อน หรือการทำเคมีต่างๆ",description:"ปัญหาผมขาดร่วง ยังเป็นอีกหนึ่งปัญหาผมที่กวนใจใครหลายคน ซึ่งสามารถเกิดได้จากหลายสาเหตุไม่ว่าจะเป็นเส้นผมอ่อนแอ เปราะบางขาดง่าย หรือปัญหาจากมลภาวะภายนอกที่ทำร้ายหนังศีรษะและเส้นผม บทความนี้ไทยรัฐช็อปปิ้งขอแนะนำ 10 แชมพูลดผมร่วง ยี่ห้อไหนดี ช่วยบำรุงรากผมและเส้นผมให้แข็งแรง ทำความสะอาดได้อย่างอ่อนโยน จะมียี่ห้อไหนบ้างติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000365"]]}
+{id:1,category:"Wellness",title:"รีวิว BYO DEO PLUS ตัวช่วยเสริมความมั่นใจ เตรียมความพร้อม เสิร์ฟความสดชื่นในทุกกิจกรรม",concept:"หมดกังวลเรื่องกลิ่นกายและกลิ่นปาก! แนะนำ BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ตัวช่วยจัดการกลิ่นไม่พึงประสงค์ คืนความสดชื่นมั่นใจ ติดตามได้ที่ไทยรัฐช็อปปิ้ง",description:"ปัญหาเรื่องกลิ่นไม่พึงประสงค์ไม่ว่าจะเป็นกลิ่นกาย กลิ่นปาก หรือกลิ่นที่ทำให้รู้สึกไม่มั่นใจ เป็นอีกหนึ่งประเด็นที่ทำให้เรารู้สึกกังวลเมื่อต้องอยู่ใกล้คนอื่นๆ โดยปัญหาเหล่านี้สามารถดูแลได้อย่างง่ายดายด้วยอีกหนึ่งทางเลือกอย่าง BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ที่ช่วยในการเสริมความมั่นใจ เตรียมความพร้อมให้เราได้พบเจอผู้คนได้อย่างสดชื่น จะมีความน่าสนใจอย่างไร ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001108"]]},
+{id:2,category:"Wellness",title:"10 ชาเขียวญี่ปุ่นแบบซอง ยี่ห้อไหนดี 2025 หอมเข้มข้น เติมความสดชื่น ไม่มีน้ำตาล",concept:"ชาเขียว เป็นอีกหนึ่งทางเลือกเพื่อคนรักสุขภาพ ช่วยในการดูแลร่างกาย ตลอดจนการเพิ่มความสดชื่นให้กับร่างกาย แต่นอกจากนี้ชาเขียวยังช่วยอะไรได้อีก ติดตามได้ที่นี่",description:"ชาเขียวญี่ปุ่น ถือเป็นเครื่องดื่มอีกหนึ่งประเภทที่ได้รับความนิยมทั้งในกลุ่มคนรักชาเขียวและกลุ่มคนดูแลสุขภาพ ใครที่กำลังมองหาเครื่องดื่มยามว่างที่ช่วยเพิ่มความสดชื่นและดีต่อสุขภาพ การเลือกดื่มชาเขียวญี่ปุ่นเป็นอีกทางเลือกที่น่าสนใจอยู่ไม่น้อย",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000597"]]},
+{id:3,category:"Beauty",title:"รีวิวคุชชั่น Cathy Doll One Tap Cover Matte และ Cathy Doll Not Too Matte Slide ตบผิวเป๊ะ ลากผิวโกลว์",concept:"รีวิว 2 คุชชั่น Cathy Doll สูตรล่าสุด ตอบโจทย์ทั้งคนชอบผิวแมตต์และกึ่งแมตต์ ติดตามได้ที่นี่",description:"คุชชั่นถือเป็นบิวตี้ไอเทมที่ได้รับความนิยมเสมอมา เพราะให้การปกปิดผิวที่ดี ใช้งานง่าย ประหยัดเวลาและพกพาได้สะดวก ปัจจุบันมีให้เลือกหลายยี่ห้อและหลายสูตร โดยในบทความนี้ไทยรัฐช็อปปิ้งขอหยิบเอาคุชชั่น Cathy Doll 2 สูตรล่าสุดอย่าง Cathy Doll One Tap Cover Matte Cushion และ Cathy Doll Not Too Matte Slide Cushion มารีวิวกันแบบเจาะลึก จะมีอะไรน่าสนใจบ้าง ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/beauty-and-personal-care/1000779"]]},
+{id:4,category:"Beauty",title:"AHA BHA คืออะไร ตัวช่วยผลัดเซลล์ผิว เผยผิวดูกระจ่างใส พร้อมแนะนำ 10 สกินแคร์น่าซื้อ",concept:"ช่วงที่ผ่านมาเทรนด์การผลัดเซลล์ผิวด้วย AHA BHA ได้รับความสนใจเป็นอย่างมาก แต่บางคนอาจจะยังไม่รู้จักสารสำคัญเหล่านี้ดี บทความนี้จึงพาคนอ่านไปลงรายละเอียดเกี่ยวกับสารดังกล่าวกันให้มากขึ้น",description:"ปัญหาเรื่องรอยสิว ผิวหน้าไม่กระจ่างใส ดูไม่เรียบเนียน อาจเป็นอีกหนึ่งปัญหาที่กวนใจใครหลายคน โดยหนึ่งในวิธียอดนิยมที่ช่วยดูแลปัญหาเหล่านี้นั้นคือ “การผลัดเซลล์ผิว” หรือการขจัดเซลล์ผิวที่เสื่อมสภาพแล้ว เพื่อให้ผิวหน้ากลับมาดูกระจ่างใส สุขภาพดีอีกครั้ง ซึ่งสารสำคัญที่ช่วยในกระบวนการผลัดเซลล์ผิวเราอาจต้องพูดถึงสารอย่าง AHA และ BHA ที่มักผสมอยู่ในผลิตภัณฑ์ช่วยผลัดเซลล์ผิวต่างๆ แต่สารทั้งสองชนิดคืออะไร บทความนี้ไทยรัฐช็อปปิ้งรวบรวมมาให้แล้ว",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000611"]]},
+{id:5,category:"Wellness",title:"ไร้กังวลกลิ่นกาย! รู้จัก “สารสกัดลูกพลับญี่ปุ่น” ตัวช่วยเสริมความมั่นใจ จัดการปัญหากลิ่นไม่พึงประสงค์",concept:"บทความเน้นสร้างความรู้ความเข้าใจเกี่ยวกับการ “สารสกัดลูกพลับญี่ปุ่น” ว่ามีประโยชน์อย่างไรบ้าง และมีความน่าสนใจ ตลอดจนผลงานวิจัยที่ช่วยสร้างคุณค่าให้สารสกัดนี้",description:"ปัญหาเรื่องกลิ่นกายไม่พึงประสงค์ กลิ่นปาก หรือกลิ่นแก่ เป็นอีกหนึ่งข้อกังวลใจของใครหลายๆ คน โดยเฉพาะคนที่ต้องพบปะผู้คนเป็นประจำอาจรู้สึกไม่สดชื่นและไม่มั่นใจได้ง่าย บทความนี้จะชวนทุกคนมาทำความเข้าใจว่าปัญหาเหล่านี้เกิดขึ้นได้อย่างไร",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001171"]]},
+{id:6,category:"Beauty",title:"เปิดเคล็ด(ไม่)ลับ ให้ผิวแลดูสวยและกระจ่างใสครบ 6 มิติ ไปกับ ‘Clarifique Pro-Solution’ จาก LANCÔME",concept:"โว้กบิวตี้พาเปิดไอเท็มชิ้นล่าสุดจาก LANCÔME พร้อมรังสรรค์ผิวหน้าให้เเลดูกระจ่างใสครบ 6 มิติ",description:"การมีผิวหน้าสุขภาพดี เป็นหนึ่งในเป้าหมายที่ใครหลายคนต่างต้องการพิชิต ทว่าเส้นทางแห่งการดูแลและการบำรุงเพื่อให้ได้ผิวหน้าที่พึงพอใจนั้นอาจไม่ง่ายดายนัก ไม่ว่าจะเป็นการต่อสู้กับมลภาวะที่ต้องพบเจอในแต่ละวัน การปรับเปลี่ยนไลฟ์สไตล์ที่อาจต้องใช้เวลา ตลอดจนการเลือกใช้สกินแคร์ที่ได้รับมาตรฐานและเหมาะกับผิวหน้าของเราอย่างแท้จริง ครั้งนี้โว้กบิวตี้เลยอาสาพาแฟนๆ ไปเปิดอีกหนึ่งเคล็ด(ไม่)ลับ ที่ช่วยเผยผิวหน้าที่เปล่งปลั่ง ดูสุขภาพดี ทั้งยังเพิ่มความกระจ่างใสครบทั้ง 6 มิติ กับ “Clarifique Pro-Solution” ไอเท็มชิ้นใหม่ล่าสุดจาก LANCÔME",links:[["Read Full Article","https://vogue.co.th/beauty/article/lancome-clarifique-pro-solution-6d-brightening"]]},
+{id:7,category:"Food",title:"#VogueFoodGuide เปิด 7 เมนูของว่างสุดคลีน เอาใจเหล่าคนรักการกินพร้อมสุขภาพที่ดี!",concept:"#VogueFoodGuide พบกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",description:"เทรนด์การรับประทานอาหารที่ยังคงมาเเรงเเละได้รับความนิยมในปัจจุบัน เราคงต้องยกให้ “อาหารคลีน” เป็นหนึ่งในลิสต์อันดับต้นๆ ของใครหลายคน โดยเฉพาะคนที่กำลังดูเเลรูปร่างให้เป็นไปตามความต้องการ การรับประทานอาหารคลีนที่ปราศจากสารปรุงเเต่งที่ไม่จำเป็นจึงเป็นทางเลือกที่น่าสนใจ เเละในครั้งนี้ #VoueFoodGuide จึงพาแฟนๆ และคนรักการกินมาลิ้มลองกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",links:[["Read Full Article","https://vogue.co.th/article/vogue-food-guide-clean-food"]]},
+{id:8,category:"Travel",title:"10 ที่เที่ยวเชียงใหม่ 2568 เที่ยวไหนดี รับลมหนาว สัมผัสธรรมชาติ กิจกรรมสนุก",concept:"รวมโลเคชั่นน่าเที่ยวในจังหวัดเชียงใหม่ ครบทุกสไตล์ ไม่ว่าจะเป็นการท่องเที่ยวเชิงวัฒนธรรม ธรรมชาติ วิถีชีวิต และอื่นๆ พร้อมแนะนำแพ็กเกจที่น่าสนใจ",description:"“เชียงใหม่” เป็นอีกหนึ่งหมุดหมายที่หลายคนมักเลือกเดินทางไปท่องเที่ยวโดยเฉพาะในช่วงท้ายปี เพราะมีลมหนาว ธรรมชาติ และกิจกรรมสนุกๆ มากมาย บทความนี้รวบรวม 10 ที่เที่ยวเชียงใหม่ สถานที่น่าเที่ยว กิจกรรมน่าสนใจ สัมผัสธรรมชาติ พร้อมแพ็กเกจท่องเที่ยวสุดคุ้มค่า",links:[["Read Full Article","https://www.thairath.co.th/shopping/travel/1000785"]]},
+{id:9,category:"Beauty",title:"10 แชมพูลดผมร่วง ยี่ห้อไหนดี 2025 บำรุงเส้นผมให้แข็งแรง กระตุ้นการงอกใหม่ของเส้นผม",concept:"แนะนำแชมพูลดผมร่วง ที่ตอบโจทย์กับปัญหาของกลุ่มคนที่มีปัญหาเรื่องผมขาดร่วง ไม่ว่าจะเกิดจากการโดนความร้อน หรือการทำเคมีต่างๆ",description:"ปัญหาผมขาดร่วง ยังเป็นอีกหนึ่งปัญหาผมที่กวนใจใครหลายคน ซึ่งสามารถเกิดได้จากหลายสาเหตุไม่ว่าจะเป็นเส้นผมอ่อนแอ เปราะบางขาดง่าย หรือปัญหาจากมลภาวะภายนอกที่ทำร้ายหนังศีรษะและเส้นผม บทความนี้ไทยรัฐช็อปปิ้งขอแนะนำ 10 แชมพูลดผมร่วง ยี่ห้อไหนดี ช่วยบำรุงรากผมและเส้นผมให้แข็งแรง ทำความสะอาดได้อย่างอ่อนโยน จะมียี่ห้อไหนบ้างติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000365"]]},
+{id:10,category:"Tech & Gadgets",title:"เทียบ Galaxy S25 Ultra และ Galaxy S24 Ultra ต่างกันยังไง สมาร์ทโฟนรุ่นไหนคุ้มค่า",concept:"เปิดตัวกันแล้วกับ Samsung Galaxy S25 Ultra ใครที่กำลังลังเลว่าจะซื้อดีไหม ซื้อแล้วคุ้มหรือไม่ ไทยรัฐช็อปปิ้งรวบรวมมาให้แล้ว",description:"เปิดตัวกันไปแล้วกับ Samsung Galaxy S25 Series สมาร์ทโฟนรุ่นใหม่แห่งปี 2025 ที่มาพร้อมกับฟีเจอร์และคุณสมบัติใหม่ๆ ที่รอให้เหล่าคนรักซัมซุงได้สัมผัส สำหรับใครที่กำลังตัดสินใจจะซื้อโทรศัพท์มือถือเครื่องใหม่ แต่ยังลังเลระหว่าง Galaxy S25 Ultra และ Galaxy S24 Ultra บทความนี้ไทยรัฐช็อปปิ้ง จะพาไปเจาะฟีเจอร์ของ 2 สมาร์ทโฟนตัวท็อป ว่าต่างกันอย่างไรบ้างและรุ่นไหนคุ้มค่า หรือเหมาะกับใคร",links:[["Read Full Article","https://www.thairath.co.th/shopping/electronics/1000569"]]},
+{id:11,category:"Beauty",title:"รีวิว Daeng Gi Meo Ri สูตร Jingi เซ็ตดูแลผมสูตรล่าสุด บำรุงผมให้นุ่มสลวย ลดผมขาดร่วง",concept:"แนะนำแชมพูลดผมร่วง ที่ตอบโจทย์กับปัญหาของกลุ่มคนที่มีปัญหาเรื่องผมขาดร่วง ไม่ว่าจะเกิดจากการโดนความร้อน หรือการทำเคมีต่างๆ",description:"ปัญหาผมขาดร่วง ยังเป็นอีกหนึ่งปัญหาผมที่กวนใจใครหลายคน ซึ่งสามารถเกิดได้จากหลายสาเหตุไม่ว่าจะเป็นเส้นผมอ่อนแอ เปราะบางขาดง่าย หรือปัญหาจากมลภาวะภายนอกที่ทำร้ายหนังศีรษะและเส้นผม บทความนี้ไทยรัฐช็อปปิ้งขอแนะนำ 10 แชมพูลดผมร่วง ยี่ห้อไหนดี ช่วยบำรุงรากผมและเส้นผมให้แข็งแรง ทำความสะอาดได้อย่างอ่อนโยน จะมียี่ห้อไหนบ้างติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000673"]]},
+{id:12,category:"Lifestyle",title:"10 เทียนหอม ยี่ห้อไหนดี 2024 กลิ่นหอมละมุน ผ่อนคลาย พร้อมวิธีเลือกแบบมือโปร",concept:"เอาใจคนรักเทียนหอม พร้อมเจาะลึกเทียนหอมรุ่นขายดีจากแต่ละยี่ห้อว่ามีกลิ่นหอมแบบไหน มีความโดดเด่นอย่างไร และแนะนำการเลือกซื้อเทียนหอมอย่างไรให้เหมาะกับห้อง",description:"อีกหนึ่งไอเทมที่ได้รับความนิยมสูงอย่าง “เทียนหอม” เป็นอีกหนึ่งทางเลือกอันดับแรกๆ อีกด้วย ปัจจุบันเทียนหอมมีให้เลือกหลายกลิ่น หลายยี่ห้อ บทความนี้ไทยรัฐช็อปปิ้งขอนำเสนอ 10 เทียนหอม ยี่ห้อไหนดี หอมกลิ่นอะโรมา พร้อมสร้างบรรยากาศที่ผ่อนคลายในบ้าน",links:[["Read Full Article","https://www.thairath.co.th/shopping/home-appliances/1000417"]]},
+{id:13,category:"Beauty",title:"แนะนำ 10 น้ำหอมแบรนด์ไทย ยี่ห้อไหนดี 2024 กลิ่นหอมสะอาด ราคาประหยัด",concept:"น้ำหอมแบรนด์ไทย ถือเป็นแบรนด์น้ำหอมที่ได้รับความสนใจเป็นอย่างมาก ทั้งในกลุ่มคนไทยและกลุ่มคนต่างชาติ บทความนี้เลยแนะนำน้ำหอมฝีมือคนไทย ที่อัดแน่นไปด้วยคุณภาพ มาพร้อมกลิ่นหอมที่ยูนีค",description:"น้ำหอมแบรนด์ไทย เป็นน้ำหอมที่ได้รับความนิยมเพิ่มสูงขึ้นในปัจจุบัน ไม่ว่าจะเป็นคุณภาพน้ำหอมที่ถูกออกแบบมาให้ตอบโจทย์กับสภาพอากาศของประเทศไทย ตลอดจนกลิ่นที่มีความเฉพาะตัวและราคาที่คุ้มค่าไม่แพ้กับเหล่าแบรนด์ดัง มีให้เลือกทั้งน้ำหอมผู้ชาย น้ำหอมผู้หญิง และน้ำหอม Unisex ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000453"]]},
+{id:14,category:"Beauty",title:"รู้จักกับ “Divana” แบรนด์สปา-เครื่องหอม ที่มาพร้อมความหลงใหลในธรรมชาติ",concept:"Divana แบรนด์สปาและเครื่องหอมที่รังสรรค์ความหอมขึ่นจากความหลงใหลในธรรมชาติ สู่กลิ่นหอมที่มีความเฉพาะตัว มาพร้อมกับการบริการด้านสปาที่เต็มไปด้วยคุณภาพเพื่อความผ่อนคลาย",description:"หนึ่งในวิธีที่ช่วยผ่อนคลายความเมื่อยล้าจากการใช้ชีวิตที่เต็มไปด้วยความเร่งรีบและเคร่งเครียด หลายคนคงนึกถึงการทำสปา กิจกรรมที่ช่วยสร้างบรรยากาศสุดผ่อนคลายให้เราได้สัมผัสผ่านกลิ่นหอมที่เป็นเอกลักษณ์ ในบทความนี้ไทยรัฐช็อปปิ้งเลยจะพาทุกคนไปทำความรู้จักกับ “Divana (ดีวานา)” แบรนด์สปาและเครื่องหอมสัญชาติไทย ที่นำเอาความหลงใหลในธรรมชาติ มาเป็นหัวใจหลักในการบอกเล่าเรื่องราวผ่านกลิ่นหอมและบริการระดับพรีเมียม",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000386"]]},
+{id:15,category:"Travel",title:"เตรียมปักหมุดต้อนรับวันหยุดกับ 7 ประเทศน่าเที่ยวฉบับคนงบน้อย",concept:"แม้จะมีงบจำกัดแต่คุณก็สามารถพาตัวเองไปยังสถานที่อันเปี่ยมไปด้วยธรรมชาติและความคลาสสิกเหล่านี้ได้",description:"นอกจากช่วงไฮซีซั่นจะเป็นหนึ่งในช่วงเวลาที่ใครหลายคนต่างเดินทางท่องเที่ยวไปยังโลเคชั่นต่างๆ เนื่องด้วยความสวยงามทางธรรมชาติอันเป็นไฮไลต์โมเมนต์ที่รอให้เหล่านักเดินทางไปสัมผัสด้วยตาของตนเอง แต่อย่างที่เรารู้กันดีว่าช่วงเวลาเเบบนี้ค่าใช้จ่ายต่างๆ นั้นมักสูงขึ้นเมื่อเทียบกับราคาทั่วไป เพราะฉะนั้นในครั้งนี้เราจึงขออาสาพาผู้อ่านไปทำความรู้จักกับ 7 ประเทศน่าเที่ยว ทั้งประหยัดงบ และพบความสวยงามนอกฤดูท่องเที่ยว",links:[["Read Full Article","https://vogue.co.th/article/7-location-for-travel"]]},
+{id:16,category:"Lifestyle",title:"ชวนส่องผลงานศิลป์ ณ Taipei Fine Art Museum กับเรื่องราวที่ว่าด้วยอนาคตของมนุษย์",concept:"พาส่องนิทรรศการ Taipei Fine Art Museum ที่ได้นำเอาแนวคิดที่หลายคนได้วาดฝันไว้มานำเสนอผ่านงานประติมากรรมที่สมจริงขั้นสุด",description:"ภาพฝันในอนาคตที่เหล่ามนุษยชาติได้วาดไว้คงเป็นอะไรที่หนีไม่พ้นเรื่องราวของเทคโนโลยี ความทันสมัย ตลอดจน AI และจักรกลต่างๆ ที่จะเข้ามามีบทบาทเป็นอย่างมากในชีวิตประจำวัน และถ้าหากภาพฝันเหล่านั้นไม่ได้เป็นเพียงภาพนามธรรม มนุษย์ในอนาคตจะมีลักษณะเช่นไร โดยภาพฝันเหล่านี้ได้ถูกศิลปินมากความสามารถมารังสรรค์จนกลายเป็นงานศิลปะที่จับต้องได้ เเละถูกจัดแสดงไว้ที่ Taipei Fine Art Museum ภายใต้คอนเซปต์ \"SUPERNATURAL: Sculptural Visions of the Body\" คอนเซปต์ที่ว่าด้วยอนาคตของร่างกายมนุษย์ในยุค Anthropocene ยุคสมัยที่มนุษย์สามารถปรับเปลี่ยนชีวิตในธรรมชาติได้ทั้งหมด",links:[["Read Full Article","https://vogue.co.th/article/taipei-fine-art-museum"]]},
+{id:17,category:"Travel",title:"เปิดประสบการณ์สุดวินเทจกับโรงแรมที่มีอายุมากกว่า 600 ปี ณ Castle Combe",concept:"การเลือกเดินทางมาเยือน Castle Combe ในชุมชนสุดอบอุ่น ณ เกาะอังกฤษ คงเป็นอีกหนึ่งแพลนที่ดีไม่น้อย",description:"หากคุณกำลังมองหาประสบการณ์แปลกใหม่ไม่ซ้ำใครสำหรับทริปการเดินทางครั้งหน้า การเลือกเดินทางมาเยือนชุมชนสุดอบอุ่น ณ เกาะอังกฤษ คงเป็นอีกหนึ่งแพลนที่ดีไม่น้อย เพราะสถานที่แห่งนี้สามารถทำให้คุณได้พบประสบการณ์อันน่าหลงใหลผ่าน “Castle Combe” สถานที่สุดวินเทจที่มีอายุมากกว่า 600 ปี เปี่ยมล้นไปด้วยความงามและความเงียบสงบจากธรรมชาติ ผสานเข้ากับภูมิทัศน์ที่งดงามและความร่มรื่นที่คุณไม่อาจลืมไป",links:[["Read Full Article","https://vogue.co.th/article/castle-combe"]]},
+{id:18,category:"Lifestyle",title:"#VogueFoodGuide เปิดพิกัดบาร์(ไม่)ลับใจกลางกรุง ดื่มด่ำกับมู้ดสุดชิลเคล้าเครื่องดื่มรสเยี่ยม",concept:"เตรียมตัวปล่อยใจให้ไม่เครียดไปกับบาร์เหล่านี้ ที่โว้กรวบรวมมาให้ พร้อมชวนเพื่อนไปปล่อยใจกันแบบชิลๆ ในยามค่ำคืน",description:"หนึ่งในสถานที่ที่เต็มไปด้วยรอยยิ้ม เสียงหัวเราะ คละเคล้าไปกับเสียงเพลงเเละบรรยากาศสุดชิลเราคงต้องยกให้สถานที่ยอดนิยมอย่าง “บาร์” เป็นสถานที่หลักที่ใครหลายคนนึกถึง ทั้งสำหรับการสังสรรค์ในโอกาสต่างๆ รวมถึงการผ่อนคลายจากการทำงานอันเเสนเหนื่อยล้า ครั้งนี้ #VogueFoodGuide จึงอาสาพาเเฟนๆ ไปเปิดพิกัดเหล่าบาร์(ไม่)ลับใจกลางกรุงเทพมหานครที่กำลังได้รับความนิยมในขณะนี้",links:[["Read Full Article","https://vogue.co.th/article/bar-center"]]},
+{id:19,category:"Fashion",title:"ขีดเขียนเรื่องราวฉบับใหม่บนโลกแฟชั่นไปกับ Valentino ผ่านลวดลายที่แฝงไปด้วยเสน่ห์จากโลโก้สุดไอคอนิก!",concept:"ย้อนเล่าเรื่องราวและประวัติของแบรนด์ Valentino พร้อมเชื่อมโยงเข้ากับที่มาของลวดลายโมโนแกรมอันเป็นเอกลักษณ์ของแบรนด์ที่ผู้อำนวยการฝ่ายสร้างสรรค์คนล่าสุดอย่าง \"Pierpaolo Piccioli” ได้หยิบยกมาบอกเล่าตัวตนฉบับใหม่อีกครั้ง",description:"โลโก้เป็นดั่งสัญลักษณ์ของตัวอักษร ถ้อยคำ เป็นพื้นที่ที่ถูกเว้นว่างไว้ ตลอดจนเป็นรูปทรงทางสถาปัตยกรรม ที่สร้างขึ้นมาเพื่อถ่ายทอดความงดงามและวัฒนธรรมออกไปสู่ผู้คน",links:[["Read Full Article","https://www.vogue.co.th/fashion/article/valentino-toile-iconographe-campainge-2022"]]},
+{id:20,category:"Fashion",title:"โว้กพาชมอีกหนึ่งแฟชั่นเซ็ตจาก 'Alexander McQueen' คอลเล็กชั่นที่ถักทอด้วยแรงบันดาลใจจาก 'เชื้อรา'",concept:"แรงบันดาลใจจากเส้นใยของเชื้อราอาจจะดูเป็นสิ่งที่เล็กน้อย ทว่าครั้งนี้ Alexander McQueen กลับหยิบยกเอาแรงบันได้ใจนี้มาบอกเล่าเสื้อผ้าและแฟชั่นไอเท็มให้เปี่ยมไปด้วยความน่าสนใจมากยิ่งขึ้น",description:"Sarah Burton กล่าวว่า “ไมซีเลียม เชื่อมโยงแม้แต่หลังคาของตึกระฟ้าที่สูงที่สุด เข้ากับต้นไม้ หญ้า ผืนดิน สัตว์ รวมไปถึงมนุษย์ ไมซีเลียมมีพลังที่เชื่อมโยงถึงกันที่แสนลึกซึ้ง ถ่ายทอดการสื่อสารผ่านความมหัศจรรย์จากใต้ดิน ทำให้ต้นไม้สามารถเชื่อมต่อและรับรู้ถึงการมีอยู่ของกันและกัน”",links:[["Read Full Article","https://www.vogue.co.th/fashion/article/fashion-set-alexander-mc-queen-mycelium-collection-2022"]]},
+{id:21,category:"Fashion",title:"ร่วมชมกระเป๋าชิ้นประวัติศาสตร์ พร้อมสัมผัสเสน่ห์แห่งแฟชั่นเหนือกาลเวลาของแบรนด์ 'GUCCI'",concept:"พาผู้อ่านเดินทางไปพบกับทุกไอเท็มใน Installation of Archive Pieces จากแบรนด์ระดับโลกอย่าง GUCCI ตั้งแต่กระเป๋าที่มีเพียงชิ้นเดียวในโลก รวมถึงกระเป๋าที่ได้รับความนิยมสูงในแต่ละช่วงปี พร้อมเจาะประวัติความเป็นมาที่น่าสนใจของไอเท็มหลายๆ ชิ้นให้เราได้รู้จักกันมากยิ่งขึ้น",description:"กุชชี่ขนขบวนไอเท็มแฟชั่นที่หาชมได้ยาก ส่งตรงจากเมืองฟลอเรนซ์ ประเทศอิตาลี มาให้สาวกกุชชี่ชาวไทยได้สัมผัสกันอย่างใกล้ชิดกับนิทรรศการ ‘Installation of Archive Pieces’",links:[["Read Full Article","https://www.vogue.co.th/fashion/article/gucci-installation-of-archive-pieces-at-the-emoprium"]]},
+{id:22,category:"Watches&Jewelry",title:"เผยเสน่ห์และความงดงามอันวิจิตรบนเรือนเวลาประดับเพชรสีดำ ‘Vanguard Rose Skeleton’ จาก Franck Muller",concept:"เจาะลึกทุกดีเทลของนาฬิกาที่เต็มไปด้วยมนต์เสน่ห์แห่งกาบเวลา จาก Franck Muller ในคอลเล็กชั่น Vanguard Rose Skeleton Black Diamonds เรือนเวลาอันสง่างามพร้อมประดับด้วยอัญมณีต่างๆ ผลงานการออกแบบแสนประณีตของช่างฝีมือชั้นสูง",description:"\"Franck Muller\" เผยให้เราได้เห็นมนต์เสน่ห์อันเย้ายวนในแบบฉบับใหม่ บอกเล่าเรื่องราวของสีสันผ่านเฉดสีแห่งฤดูใบไม้ผลิพร้อมกับเพชรสีดำที่ประดับลงอย่างประณีต ภายใต้ตัวเรือนเวลาที่หรูหราเเละเป็นเอกลักษณ์อย่าง \"Vanguard Rose Skeleton Black Diamonds\"",links:[["Read Full Article","https://www.vogue.co.th/watches-jewellery/article/franck-muller-vanguard-rose-skeleton-black-diamonds-2022"]]},
+{id:23,category:"Watches&Jewelry",title:"Cartier เผยชิ้นงานไฮจิวเวลรีใหม่ล่าสุดจากคอลเล็กชั่นสุดสร้างสรรค์ที่แฝงไปด้วยความขบถทางงานศิลป์",concept:"เปิดเรื่องราวของผืนป่าที่แฝงไปด้วยตำนานฉบับใหม่ของ Cartier ในคอลเล็กชั่น Tete a Tete ถ่ายทอดผ่านเกำไลข้อมือหัวสัตว์ที่พร้อมเผยสีสันแห่งชีวิตของเหล่าสัตว์ป่าให้เราได้เห็นอีกครั้ง",description:"กาลครั้งหนึ่งนานมาเเล้ว... เสือแพนเตอร์ผู้ครองบัลลังก์อย่างโดดเดี่ยวกำลังถูกเติมเต็มด้วยสีสันแห่งผืนป่าที่ถูกรังสรรค์ขึ้นมาโดย Cartier",links:[["Read Full Article","https://www.vogue.co.th/watches-jewellery/article/cartier-tete-a-tete-collection-2022"]]},
+{id:24,category:"Lifestyle",title:"เปิดเส้นทางการแสดง ‘คิมแทรี’ นางเอกดาวรุ่งในบทบาทสุดท้าทายกับ ‘นาฮีโด’ จาก Twenty Five Twenty One",concept:"เปิดประวัติและผลงานการแสดงของนางเอกสาวมากความสามารถ \"คิมแทรี\" เจ้าของบทบาทนักกีฬาฟันดาบผู้ประสบความสำเร็จในเรื่อง Twenty Five Twenty On ซีรี่ส์ยอดนิยมบนแพลตฟอร์มสตรีมมิ่ง Netflix",description:"คิมแทรี' นางเอกสาวมากความสามารถ ในครั้งนี้เธอกลับมาพร้อมกับบทบาทสุดท้าทายจากเรื่อง Twenty Five Twenty One",links:[["Read Full Article","https://www.vogue.co.th/lifestyle/article/kim-tae-ri-twenty-five-twenty-one"]]},
+{id:25,category:"Interview",title:"#VOGUEMORE ย้อนรอยสายธารแห่งกาลเวลาไปกับ ‘มิว-นิษฐา’ พร้อมเปิดประตูสู่บทบาทชีวิตครั้งใหม่ของเธอ",concept:"นำเสนอเรื่องราวและเส้นทางชีวิตของ \"มิว-นิษฐา\" เผยตัวตนตั้งอีดถึงปัจจุบันที่กว่าเธอจะประสบความสำเร็จในทุกวันนี้ต้องผ่านอะไรมาบ้าง ทั้งยังพบกับเส้นและบทบาทชีวิตครั้งใหม่ของเธอในฐานะ \"แม่\" อันเต็มไปด้วยความท้าทาย",description:"พอได้เริ่มต้นชีวิตของการเป็นแม่มันกลายเป็นสิ่งที่มากกว่าอาชีพ แต่มันคือหน้าที่ ทุกวินาทีของการเป็นแม่นั้นเต็มไปด้วยความท้าทาย ตั้งแต่ตื่นนอนมาเราก็รับบทคุณแม่แล้ว และมันจะเป็นเช่นนี้ไปจนตลอดชีวิตของมิว",links:[["Read Full Article","https://www.vogue.co.th/fashion/article/interview-mew-nittha-vogue-more"]]},
+{id:26,category:"Interview",title:"พบสกินแคร์ในดวงใจของ ‘หมาก-ปริญ’ กับ N°1 de Chanel เซรั่มสูตรเข้มข้นพร้อมสารสกัดจากดอกคามิลเลียสีแดง",concept:"คุยกับ \"หมาก-ปริญ\" เจาะลึกทุกไลฟ์สไตล์ของพระเอกหนุ่มคนนี้ พร้อมรู้จักกับเซรั่มที่ผสานไปด้วยพลังจากสารสกัดของดอกคามิลเลียสีแดง กับเซรั่ม  N°1 de Chanel Red Camellia Revitalizing Serum ของ CHANEL",description:"รู้จักกับ N°1 de Chanel Red Camellia Revitalizing Serum เซรั่มเนื้อเจลใสเต็มไปด้วยสารสกัดจากดอกคามิลเลียสีเเดง มอบพลังความงามจากธรรมชาติได้อย่างตรงจุด ช่วยลดเลือนริ้วรอยแห่งช่วงวัย เผยผิวสว่างกระจ่างใสและแลดูอ่อนกว่าวัย เซรั่มในดวงใจของพระเอกหนุ่ม \"หมาก-ปริญ\"",links:[["Read Full Article","https://www.vogue.co.th/lifestyle/article/chanel-no-1-serum-with-red-camillia-extract"]]},
+{id:27,category:"Interview",title:"#VOGUEMORE การวางแผนอนาคตของ \"เบลล่า-ราณี แคมเปน\" การทำธุรกิจ และการชมตัวเองทุกวัน",concept:"พูดคุยกับ \"เบลล่า ราณี\" ตั้งแต่เรื่องราวเบื้องหลังและแรงบันดาลใจของเธอต่ออาชีพที่พาเบลล่าก้าวสู่ประตูแห่งความสำเร็จ พร้อมเปิดสเต็ปถัดไปของชีวิตที่เธอกำลังเตรียมตัวเอาไว้ในอนาคต",description:"“วันนี้ผ่านไปได้แล้วนะ เก่งมากๆ พรุ่งนี้ก็สู้ๆ นะ” คือสิ่งที่เบลล่าพูดกับตัวเองในวันที่ทำงานมาเหนื่อยๆ #VogueMore",links:[["Read Full Article","https://www.vogue.co.th/fashion/article/bella-ranee-tory-burch-voguemore"]]},
+{id:28,category:"Interview",title:"ล้วงลึกเทคนิคการ 'คลี่ผิว' ของ ‘อาจารย์หมอรัสมิ์ภูมิ สุเมธีวิทย์’ แพทย์ด้านความงามชะลอวัยชื่อดัง",concept:"ร่วมพูดคุยและทำความรู้จักกับ อาจารย์หมอรัสมิ์ภูมิ สุเมธีวิทย์ แพทย์ผู้เชี่ยวด้านการเสริมความงาม พร้อมรู้จักกับเทคนิคลับของคุณหมออย่างการ \"คลี่ผิว\" ที่ช่วยปรับรูปหน้าให้สวยงามอย่างเป็นธรรมชาติมากยิ่งขึ้น",description:"ร่วมพูดคุยเเบบเอ็กซ์คลูซีฟกับ ‘อาจารย์หมอรัสมิ์ภูมิ สุเมธีวิทย์’ แพทย์ด้านความงามชะลอวัย ผู้คิดค้นเทคนิคเฉพาะตัวอย่าง 'Triangular Facelift' แพทย์ผู้โด่งดังเเละเป็นที่ยอมรับในเวทีระดับโลก",links:[["Read Full Article","https://vogue.co.th/beauty/beauty-treatment-rassapoom-clinic"]]},
+{id:29,category:"Interview",title:"ร่วมพูดคุยกับ คุณหมอ ธิรดา จิตตการ แพทย์ประจำรมย์รวินท์คลินิก พร้อมเคล็ดลับการสลายไขมันด้วยความเย็น",concept:"อีกหนึ่งเทรนด์ความงามที่ได้รับการนิยมคงต้องยกให้ \"การสลายไขมัน\" ครั้งนี้โว้กบิวตี้จึงพาแฟนๆ เป็นรู้จักกับอีกหนึ่งทางเลือกผ่านนวัตกรรมการสลายไขมันด้วยความเย็น ที่คุณหมอประจำคลินิกอย่าง คุณหมอ ธิรดา จิตตการ รับประกันว่าเห็นผลหลังทำอย่างแน่นอน",description:"ร่วมพูดคุยกับ คุณหมอ ธิรดา จิตตการ แพทย์ประจำรมย์รวินท์คลินิก พร้อมเคล็ดลับการสลายไขมันด้วยความเย็น",links:[["Read Full Article","https://vogue.co.th/beauty/cool-sculpting-at-romrawin-clinic-with-dr-thirada"]]}
 ];
 
 const social=[
@@ -231,7 +272,8 @@ const articleImages={
 ["https://images.pexels.com/photos/4857813/pexels-photo-4857813.jpeg?auto=compress&cs=tinysrgb&w=800","Flat lay of eucalyptus branch and serum bottle on marble surface, perfect for skincare themes."],
 ["https://images.pexels.com/photos/28354485/pexels-photo-28354485.jpeg?auto=compress&cs=tinysrgb&w=800","A delicious and healthy bowl of energy balls made with nuts and dates, perfect for a nutritious snack."],
 ["https://images.pexels.com/photos/2166553/pexels-photo-2166553.jpeg?auto=compress&cs=tinysrgb&w=800","Beautiful sunrise at a temple in Chiang Mai, Thailand"],
-["https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800","Hands holding a hairbrush with healthy hair care aesthetic"]],
+["https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800","Hands holding a hairbrush with healthy hair care aesthetic"],
+["https://images.pexels.com/photos/404280/pexels-photo-404280.jpeg?auto=compress&cs=tinysrgb&w=800","Modern flagship smartphone display on sleek dark background"]],
 "social-grid":[
 ["https://images.pexels.com/photos/11165819/pexels-photo-11165819.jpeg?auto=compress&cs=tinysrgb&w=800","Brown gift box with red ribbon surrounded by hearts on a dark stone background."],
 ["https://images.pexels.com/photos/19572632/pexels-photo-19572632.jpeg?auto=compress&cs=tinysrgb&w=800","Stylish flat lay showcasing beauty products with oils, jade roller, and leaves for a natural skincare routine."],
@@ -245,69 +287,156 @@ const articleImages={
 ["https://images.pexels.com/photos/13767417/pexels-photo-13767417.jpeg?auto=compress&cs=tinysrgb&w=800","A stunning close-up of a perfume bottle surrounded by smoke, creating a mysterious vibe."]]
 };
 
-// Smart Image Fallback Handler: tries GitHub .png -> GitHub .jpg -> Stock Fallback
+// Smart Image Fallback Handler: tries GitHub .png -> .jpg -> .jpeg -> .webp -> Stock Fallback
 function handleCardImgError(img){
   const step = Number(img.dataset.step || 0);
   const baseName = img.dataset.basename;
-  if(step === 0){
-    img.dataset.step = "1";
-    img.src = `${GITHUB_BASE}${baseName}.jpg?raw=true`;
-  } else if(step === 1){
-    img.dataset.step = "2";
-    img.src = img.dataset.fallback;
+  const exts = [".jpg", ".jpeg", ".webp"];
+  if(step < exts.length){
+    img.dataset.step = String(step + 1);
+    img.src = `${GITHUB_BASE}${baseName}${exts[step]}?raw=true`;
   } else {
     img.onerror = null;
-    img.src = "https://placehold.co/800x450/242429/C9C8C7?text=Preview";
+    img.src = img.dataset.fallback;
   }
 }
 
-// Render Cards
-function renderCards(items,gridId){
-  const prefixMap = {"work-grid":"article", "social-grid":"social", "personal-grid":"personal"};
-  const prefix = prefixMap[gridId];
-  document.getElementById(gridId).innerHTML=items.map((item,i)=>{
-    const [fallbackSrc,alt]=articleImages[gridId][i];
-    const baseName = `${prefix}${i+1}`;
-    const githubPng = `${GITHUB_BASE}${baseName}.png?raw=true`;
-    return `<article class="card" data-category="${escapeHTML(item.category)}">
-      <div class="card-top"><span class="tag">${escapeHTML(item.category)}</span></div>
-      <span class="card-image-space" aria-hidden="true"></span>
-      <img id="${gridId}-image-${i+1}" class="card-image" src="${escapeHTML(githubPng)}" data-basename="${escapeHTML(baseName)}" data-fallback="${escapeHTML(fallbackSrc)}" onerror="handleCardImgError(this)" alt="${escapeHTML(alt)}" loading="lazy" width="800" height="450">
-      <h3>${escapeHTML(item.title)}</h3>
-      <details>
-        <summary>View project details${gridId==="work-grid"?`<a class="article-arrow" href="${escapeHTML(item.links[0][1])}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(item.title)} on the landing site" onclick="event.stopPropagation()">↗</a>`:""}</summary>
-        <div class="detail-body">
-          <strong>Concept</strong>
-          <p class="concept">${escapeHTML(item.concept)}</p>
-          <strong>Short Description</strong>
-          <p class="description">${escapeHTML(item.description)}</p>
-          <div class="links">${item.links.map(([name,url])=>`<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(name)} ↗</a>`).join("")}</div>
-        </div>
-      </details>
-    </article>`;
-  }).join("");
+// Build single card HTML (supports translucent See More overlay on the 9th card)
+function buildCardHTML(item, i, gridId, prefix, seeMoreOpts=null){
+  const imgNum = item.id || (i + 1);
+  const fallbackEntry = (articleImages[gridId] && articleImages[gridId][imgNum - 1]) || ["https://placehold.co/800x450/242429/C9C8C7?text=Article+Preview", item.title];
+  const [fallbackSrc, alt] = fallbackEntry;
+  const baseName = `${prefix}${imgNum}`;
+  const githubPng = `${GITHUB_BASE}${baseName}.png?raw=true`;
+  const isWork = gridId === "work-grid" || gridId === "archive-grid";
+  const extraAttrs = seeMoreOpts
+    ? ` role="button" tabindex="0" onclick="openArticleArchive('${escapeHTML(seeMoreOpts.category)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openArticleArchive('${escapeHTML(seeMoreOpts.category)}');}" aria-label="See more articles, ${seeMoreOpts.total} total articles"`
+    : "";
+  const overlayHTML = seeMoreOpts
+    ? `<div class="see-more-overlay">
+        <span class="see-more-count">${escapeHTML(seeMoreOpts.badge)}</span>
+        <div class="see-more-title">See more<span style="color:var(--accent)">.</span></div>
+        <p class="see-more-sub">${escapeHTML(seeMoreOpts.sub)}</p>
+        <span class="see-more-btn">${escapeHTML(seeMoreOpts.btn)} ↗</span>
+      </div>`
+    : "";
+  return `<article class="card${seeMoreOpts ? " see-more-card" : ""}" data-category="${escapeHTML(item.category)}"${extraAttrs}>
+    ${overlayHTML}
+    <div class="card-top"><span class="tag">${escapeHTML(item.category)}</span></div>
+    <span class="card-image-space" aria-hidden="true"></span>
+    <img id="${gridId}-image-${imgNum}" class="card-image" src="${escapeHTML(githubPng)}" data-basename="${escapeHTML(baseName)}" data-fallback="${escapeHTML(fallbackSrc)}" onerror="handleCardImgError(this)" alt="${escapeHTML(alt)}" loading="lazy" width="800" height="450">
+    <h3>${escapeHTML(item.title)}</h3>
+    <details>
+      <summary>View project details${isWork?`<a class="article-arrow" href="${escapeHTML(item.links[0][1])}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(item.title)} on the landing site" onclick="event.stopPropagation()">↗</a>`:""}</summary>
+      <div class="detail-body">
+        <strong>Concept</strong>
+        <p class="concept">${escapeHTML(item.concept)}</p>
+        <strong>Short Description</strong>
+        <p class="description">${escapeHTML(item.description)}</p>
+        <div class="links">${item.links.map(([name,url])=>`<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(name)} ↗</a>`).join("")}</div>
+      </div>
+    </details>
+  </article>`;
 }
 
+// Render Cards (with automatic 9-slot limit & translucent See More overlay on the 9th card when > 9 items)
+function renderCards(items,gridId,options={}){
+  const prefixMap = {"work-grid":"article", "archive-grid":"article", "social-grid":"social", "personal-grid":"personal"};
+  const prefix = prefixMap[gridId];
+  const container = document.getElementById(gridId);
+
+  if(options.limitNine && items.length > 9){
+    const first8HTML = items.slice(0, 8).map((item, i) => buildCardHTML(item, i, gridId, prefix)).join("");
+    const ninthItem = items[8];
+    const remainingCount = items.length - 8;
+    const ninthHTML = buildCardHTML(ninthItem, 8, gridId, prefix, {
+      category: "All",
+      total: items.length,
+      badge: `+${remainingCount} More Articles`,
+      sub: `ดูบทความทั้งหมด (${items.length} บทความ) พร้อมตัวกรองแยกตามหมวดหมู่`,
+      btn: "Explore All Articles"
+    });
+    container.innerHTML = first8HTML + ninthHTML;
+    return;
+  }
+
+  container.innerHTML = items.map((item, i) => buildCardHTML(item, i, gridId, prefix)).join("");
+}
+
+// Open / Close Dedicated Article Archive Page
+function openArticleArchive(initialCategory="All"){
+  document.querySelector("header.topbar").hidden = true;
+  document.querySelector("main").hidden = true;
+  document.querySelector("footer.footer").hidden = true;
+  const archiveEl = document.getElementById("article-archive");
+  archiveEl.hidden = false;
+  document.getElementById("archive-total-count").textContent = `Showing all ${work.length} articles`;
+  window.scrollTo({top: 0, behavior: "instant"});
+
+  if(initialCategory && initialCategory !== "All"){
+    const targetBtn = document.querySelector(`#archive-filters button[data-filter="${CSS.escape(initialCategory)}"]`);
+    if(targetBtn) targetBtn.click();
+  }
+}
+
+function closeArticleArchive(){
+  document.getElementById("article-archive").hidden = true;
+  document.querySelector("header.topbar").hidden = false;
+  document.querySelector("main").hidden = false;
+  document.querySelector("footer.footer").hidden = false;
+  const workSection = document.getElementById("work");
+  if(workSection) workSection.scrollIntoView({behavior: "instant"});
+}
+
+document.getElementById("close-archive-btn").addEventListener("click", closeArticleArchive);
+
 // Category Filters
-function setupFilters(items,filterId,gridId){
+function setupFilters(items,filterId,gridId,options={}){
   const container=document.getElementById(filterId),categories=["All",...new Set(items.map(x=>x.category))];
   container.innerHTML=categories.map((cat,i)=>`<button type="button" class="filter ${i===0?"active":""}" data-filter="${escapeHTML(cat)}" aria-pressed="${i===0}">${escapeHTML(cat)}</button>`).join("");
   container.addEventListener("click",e=>{
     const btn=e.target.closest("button");
     if(!btn)return;
+    const selectedCat = btn.dataset.filter;
     container.querySelectorAll("button").forEach(b=>{
       const active=b===btn;
       b.classList.toggle("active",active);
       b.setAttribute("aria-pressed",String(active));
     });
-    document.querySelectorAll(`#${gridId} .card`).forEach(card=>card.hidden=btn.dataset.filter!=="All"&&card.dataset.category!==btn.dataset.filter);
+
+    // For main work-grid when > 9 items: keep 9-slot grid with translucent See More overlay on the 9th card
+    if(options.limitNine && items.length > 9){
+      const filtered = selectedCat === "All"
+        ? items.map((item, idx) => ({item, idx}))
+        : items.map((item, idx) => ({item, idx})).filter(x => x.item.category === selectedCat);
+      const gridEl = document.getElementById(gridId);
+      if(filtered.length > 9){
+        const slice8 = filtered.slice(0, 8);
+        const ninth = filtered[8];
+        gridEl.innerHTML = slice8.map(({item, idx}) => buildCardHTML(item, idx, gridId, "article")).join("") +
+          buildCardHTML(ninth.item, ninth.idx, gridId, "article", {
+            category: selectedCat,
+            total: filtered.length,
+            badge: `+${filtered.length - 8} More in ${selectedCat}`,
+            sub: `ดูบทความในหมวด ${selectedCat} ทั้งหมด (${filtered.length} บทความ)`,
+            btn: `View All ${selectedCat}`
+          });
+      } else {
+        gridEl.innerHTML = filtered.map(({item, idx}) => buildCardHTML(item, idx, gridId, "article")).join("");
+      }
+      return;
+    }
+
+    document.querySelectorAll(`#${gridId} .card`).forEach(card=>card.hidden=selectedCat!=="All"&&card.dataset.category!==selectedCat);
   });
 }
 
-renderCards(work,"work-grid");
+renderCards(work,"work-grid",{limitNine:true});
+renderCards(work,"archive-grid");
 renderCards(social,"social-grid");
 renderCards(personal,"personal-grid");
-setupFilters(work,"work-filters","work-grid");
+setupFilters(work,"work-filters","work-grid",{limitNine:true});
+setupFilters(work,"archive-filters","archive-grid");
 setupFilters(social,"social-filters","social-grid");
 if(window.lucide) lucide.createIcons();
 
