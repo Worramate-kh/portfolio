@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#131316">
+  <title>Worramate Khamngeon — Content Creator &amp; Content Writer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root{--paper:#131316;--ink:#C9C8C7;--soft:#a9a8aa;--accent:#797CF7;--line:#55555d;--white:#242429;--sage:#D7EB76;--warm:#DC8B71}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}button,input,select,textarea{font-family:"DM Sans",sans-serif}button{cursor:pointer}a{color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:2px}.thai,.description,.concept{font-family:"Noto Sans Thai",sans-serif}.wrap{max-width:1440px;margin:auto;padding-left:clamp(24px,5vw,84px);padding-right:clamp(24px,5vw,84px)}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(19,19,22,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav-inner{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:25px}.brand{font:800 23px "Manrope",sans-serif;text-decoration:none;letter-spacing:-.075em;white-space:nowrap}.brand span{color:var(--accent)}.nav-links{display:flex;gap:clamp(13px,1.7vw,27px);align-items:center;overflow-x:auto;scrollbar-width:none}.nav-links a{font-size:11px;text-decoration:none;font-weight:800;white-space:nowrap;color:var(--ink);text-transform:uppercase;letter-spacing:.055em}.nav-links a:hover{color:var(--accent)}
+    .hero{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(250px,.55fr);min-height:0;align-items:center;gap:clamp(34px,5vw,80px);padding-top:clamp(58px,7vw,100px);padding-bottom:clamp(64px,8vw,110px)}.hero>div:first-child{min-width:0}.eyebrow{font-size:11px;text-transform:uppercase;font-weight:800;letter-spacing:.22em;color:#a5a7ff;margin:0 0 24px}.hero h1{font:800 clamp(48px,5.8vw,88px)/.98 "Manrope",sans-serif;letter-spacing:-.085em;margin:0 0 25px;overflow-wrap:anywhere}.hero h1 em{font-style:normal;color:var(--accent)}.role{font:800 clamp(17px,1.8vw,24px) "Manrope",sans-serif;margin:0 0 18px;letter-spacing:-.04em}.intro{font-size:15px;line-height:1.85;color:var(--soft);max-width:700px}.hero-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:30px}.primary{display:inline-flex;gap:20px;align-items:center;background:var(--accent);color:#131316;padding:16px 22px;text-decoration:none;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.05em;border-radius:8px;transition:background .25s}.primary:hover{background:var(--sage);color:#131316}.text-link{font-size:12px;font-weight:800;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px;text-transform:uppercase;letter-spacing:.05em}
+    .portrait-frame{position:relative;align-self:center;justify-self:end;width:100%;max-width:340px;min-height:0;height:auto;aspect-ratio:3/4;overflow:hidden;background:#C9C8C7;box-shadow:18px 18px 0 #242429;border-radius:14px}.portrait-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;filter:grayscale(12%)}.scratch-cover{position:absolute;inset:0;width:100%;height:100%;z-index:1;cursor:crosshair;touch-action:none}.scratch-cover:focus-visible{outline:3px solid var(--accent);outline-offset:-5px}.portrait-tag{position:absolute;bottom:0;right:0;background:var(--sage);color:#131316;padding:14px 20px;font-size:12px;font-weight:800;letter-spacing:.04em;z-index:2;pointer-events:none;border-top-left-radius:12px}
+    .section{padding-top:72px;padding-bottom:72px;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.section-number{color:#a5a7ff;font-size:11px;font-weight:800;letter-spacing:.2em}.section h2{font:800 clamp(40px,5.5vw,76px)/1.07 "Manrope",sans-serif;letter-spacing:-.075em;margin:16px 0 0}.section-note{max-width:330px;color:var(--soft);line-height:1.7;font-size:14px;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid var(--ink);background:transparent;padding:10px 16px;font-size:11px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.05em;border-radius:8px;transition:background .2s,color .2s}.filter:hover,.filter.active{background:var(--sage);color:#131316;border-color:var(--sage)}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;background:transparent;border:0}.card{background:var(--white);padding:26px;display:flex;flex-direction:column;min-height:260px;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative;isolation:isolate;transition:background .35s,box-shadow .35s,transform .35s,border-color .35s}.card:hover{background:#303036;border-color:var(--accent);box-shadow:0 22px 48px rgba(0,0,0,.42),0 0 0 2px rgba(121,124,247,.28);transform:translateY(-9px) scale(1.025);z-index:2}.card[hidden]{display:none}.card-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.tag{display:inline-block;background:var(--sage);color:#131316;padding:8px 10px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;border-radius:6px}.card-index{font:700 11px "DM Sans",sans-serif;color:var(--soft);letter-spacing:.1em}.card h3{font:700 clamp(19px,2vw,26px)/1.5 "Noto Sans Thai",sans-serif;letter-spacing:-.035em;margin:18px 0;max-width:560px}.card details{margin-top:auto;border-top:1px solid var(--line);padding-top:16px}.card summary{list-style:none;display:flex;align-items:center;justify-content:space-between;color:#a5a7ff;font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer}.card summary::-webkit-details-marker{display:none}.card summary:after{content:"↗";font-size:21px;font-weight:400;line-height:1}.card details[open] summary:after{content:"−"}.detail-body{padding-top:20px;color:var(--soft);font-size:14px;line-height:1.85}.detail-body strong{display:block;color:var(--ink);margin:12px 0 4px;font-family:"DM Sans",sans-serif;font-size:11px;text-transform:uppercase;letter-spacing:.13em}.detail-body p{margin:0 0 12px}.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.links a{display:inline-flex;gap:6px;align-items:center;border:1px solid var(--ink);padding:9px 12px;text-decoration:none;color:var(--ink);font:800 11px "DM Sans",sans-serif;border-radius:6px;transition:background .2s,color .2s}.links a:hover{background:var(--accent);color:#131316;border-color:var(--accent)}
+    .card-image-space{display:block;flex:none;width:100%;height:clamp(190px,21vw,275px);margin:18px 0 0}.card-image{display:block;position:absolute;top:76px;left:26px;width:calc(100% - 52px);height:clamp(190px,21vw,275px);object-fit:cover;background:#28282e;border-radius:10px;filter:saturate(.88);z-index:-1;transition:top .45s cubic-bezier(.2,.8,.2,1),left .45s cubic-bezier(.2,.8,.2,1),width .45s cubic-bezier(.2,.8,.2,1),height .45s cubic-bezier(.2,.8,.2,1),border-radius .45s,filter .45s}.card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,17,.56),rgba(10,10,17,.72) 55%,rgba(10,10,17,.92));opacity:0;z-index:0;pointer-events:none;transition:opacity .4s}.card:hover::before{opacity:1}.card:hover .card-image{top:0;left:0;width:100%;height:100%;border-radius:0;filter:saturate(1.08)}.card-top,.card h3,.card details{position:relative;z-index:1}.card:hover h3,.card:hover .card-index,.card:hover .detail-body,.card:hover .detail-body strong,.card:hover .links a{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.75)}.card:hover .card-top{z-index:1}
+    #social-grid .card summary:after{content:"+"}#social-grid .card details[open] summary:after{content:"−"}
+    #work-grid .card summary:after{content:none}#work-grid .card summary .article-arrow{font-size:21px;font-weight:400;line-height:1;color:inherit;text-decoration:none}#work-grid .card summary .article-arrow:hover{color:var(--sage)}#work-grid .card details[open] summary .article-arrow{display:none}#work-grid .card details[open] summary:after{content:"−"}
+    .feature-section{background:#202025;color:#C9C8C7}.feature-section .section-number{color:#b5b6ff}.video-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.video-card{background:#34346d;color:#f0eff0;min-height:320px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;border-radius:18px;overflow:hidden}.video-card:nth-child(2){background:#39343c}.video-card .tag{align-self:start;background:var(--sage);color:#131316}.video-card h3{font:700 clamp(25px,3vw,39px)/1.35 "Noto Sans Thai",sans-serif;letter-spacing:-.05em;margin:0 0 25px}.video-card a{display:inline-flex;align-items:center;gap:8px;color:var(--sage);font-weight:800;font-size:12px;text-decoration:none;border-bottom:1px solid var(--sage);padding-bottom:7px;text-transform:uppercase}.video-card details{margin-top:22px}.video-card summary{cursor:pointer;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.video-card p{font:13px/1.8 "Noto Sans Thai",sans-serif;color:#f0eff0}
+    .ai-panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:32px;align-items:center;padding:clamp(24px,4vw,48px);background:#28282e;color:#f0eff0;border-radius:18px}.ai-symbol{height:190px;display:grid;place-items:center;border:1px solid #C9C8C755;border-radius:14px;font:800 clamp(75px,12vw,155px) "Manrope",sans-serif;letter-spacing:-.12em;color:var(--sage)}.ai-panel h3{font:800 clamp(28px,3.5vw,46px)/1.1 "Manrope",sans-serif;letter-spacing:-.06em;margin:0 0 20px}.ai-panel p{font:15px/1.9 "Noto Sans Thai",sans-serif;color:#f0eff0}
+    .contact{background:#797CF7;color:#131316;border-top:0}.contact .section-number,.contact .eyebrow{color:#131316}.contact h2{font-size:clamp(48px,7vw,100px)}.contact-content{display:flex;justify-content:space-between;gap:30px;align-items:end}.contact-list{display:grid;gap:14px;margin-top:24px}.contact-list a,.contact-list span{font-size:clamp(16px,2vw,23px);font-weight:700;text-decoration:none;overflow-wrap:anywhere}.contact-list a:hover{text-decoration:underline}.contact-label{font-size:10px!important;text-transform:uppercase;letter-spacing:.18em;display:block;margin-bottom:5px;opacity:.8}.footer{background:#131316;color:#C9C8C7;padding:27px 0}.footer .wrap{display:flex;justify-content:space-between;gap:15px;font-size:12px}.footer a{text-decoration:none}
+    @media(max-width:1000px){.nav-inner{align-items:flex-start;flex-direction:column;padding-top:16px;padding-bottom:14px;gap:13px}.nav-links{width:100%;padding-bottom:3px}.hero{grid-template-columns:minmax(0,1.35fr) minmax(220px,.65fr)}.hero h1{font-size:clamp(48px,6.8vw,80px)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:38px;padding-top:48px;padding-bottom:66px}.portrait-frame{justify-self:start;width:min(58%,300px);max-width:300px}.section{padding-top:56px;padding-bottom:56px}.section-head{display:block}.section-note{margin-top:14px}.ai-panel{grid-template-columns:1fr}.ai-symbol{height:150px}}
+    @media(max-width:600px){.hero h1{font-size:clamp(47px,11vw,68px)}.portrait-frame{width:min(72%,280px)}.grid,.video-grid{grid-template-columns:1fr}.card{min-height:220px;padding:22px}.card-image{top:72px;left:22px;width:calc(100% - 44px)}.card:hover{transform:translateY(-5px) scale(1.01)}.section{padding-top:48px;padding-bottom:48px}.video-card{min-height:280px;padding:24px}.contact-content{display:block}.footer .wrap{flex-direction:column}.ai-panel{gap:20px}.ai-symbol{height:130px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.card-image,.card::before{transition:none}}
+  </style>
+ </head>
+ <body>
+  <!-- Sticky Top Navigation Bar -->
+  <header class="topbar">
+   <div class="wrap nav-inner">
+    <a class="brand" href="#home" aria-label="Whatthetle, back to top">what<span>thetle.</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+     <a href="#work">Article / Blog</a><a href="#social">Social Content</a><a href="#visual">Photo &amp; Video</a><a href="#personal">Personal Projects</a><a href="#ai">AI Workflow</a><a href="#contact">Contact</a>
+    </nav>
+   </div>
+  </header>
+
+  <main>
+   <!-- Hero Section with Interactive Scratch-to-Reveal Portrait -->
+   <section id="home" class="wrap hero">
+    <div>
+     <p class="eyebrow">Portfolio / Tle / Whatthetle</p>
+     <h1>Worramate
+      <br>
+      <em>Khamngeon.</em></h1>
+     <p class="role">Content Creator / Content Writer</p>
+     <p class="intro">Hi, I’m Worramate Khamngern or simply Tle (a.k.a. Whatthetle). With 5+ years of experience as a Content Creator and Writer, I specialize in transforming data insights into human-centered stories across Lifestyle, Tech &amp; Gadgets, Beauty &amp; Wellness, Entertainment, and Fashion. By integrating AI into my end-to-end content workflow—from strategic outlining to performance analysis—I bridge creativity and efficiency to create content that connects and converts.</p>
+     <div class="hero-actions">
+      <a class="primary" href="#work">Explore my work <i data-lucide="arrow-down" aria-hidden="true"></i></a><a class="text-link" href="#contact">Get in touch</a>
+     </div>
+    </div>
+    <div class="portrait-frame">
+     <img id="worramate-portrait" src="https://github.com/Worramate-kh/portfolio/blob/main/Untitled%20design%20(6).png?raw=true" onerror="this.src='https://placehold.co/600x800/242429/C9C8C7?text=Worramate+Tle'" alt="Worramate wearing a dark blazer over a white shirt, facing the camera" loading="eager" fetchpriority="high" width="600" height="800">
+     <canvas id="portrait-scratch" class="scratch-cover" role="button" tabindex="0" aria-label="Scratch to reveal Worramate’s portrait. Press Enter to reveal the whole photo."></canvas>
+     <span class="portrait-tag">Hello, I’m Tle ✳</span>
+    </div>
+   </section>
+
+   <!-- Section 01: Selected Writing -->
+   <section id="work" class="section wrap">
+    <div class="section-head">
+     <div>
+      <span class="section-number">01 / SELECTED WRITING</span>
+      <h2>Article / Blog<span style="color:var(--accent)">.</span></h2>
+     </div>
+    </div>
+    <div id="work-filters" class="filters" aria-label="Filter written work"></div>
+    <div id="work-grid" class="grid"></div>
+   </section>
+
+   <!-- Section 02: Social Content -->
+   <section id="social" class="section wrap">
+    <div class="section-head">
+     <div>
+      <span class="section-number">02 / PLATFORM STORIES</span>
+      <h2>Social Content<span style="color:var(--accent)">.</span></h2>
+     </div>
+    </div>
+    <div id="social-filters" class="filters" aria-label="Filter social content"></div>
+    <div id="social-grid" class="grid"></div>
+   </section>
+
+   <!-- Section 03: Photography & Video Editing -->
+   <section id="visual" class="section feature-section">
+    <div class="wrap">
+     <div class="section-head">
+      <div>
+       <span class="section-number">03 / VISUAL STORIES</span>
+       <h2>Photography &amp;
+        <br>
+        Video Editing<span style="color:var(--accent)">.</span></h2>
+      </div>
+     </div>
+     <div class="video-grid">
+      <article class="video-card">
+       <span class="tag">VDO Content / Vogue Thailand</span>
+       <div>
+        <h3>รีวิวอาหารไฟน์ไดนิ่งจากร้าน Cote Bangkok โดยเชฟ Mauro</h3>
+        <a href="https://www.instagram.com/voguethailand/reel/Cc5Bo8LDSrL/" target="_blank" rel="noopener noreferrer">Watch the reel <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        <details>
+         <summary>Read original caption</summary>
+         <p>โว้กพาเปิดประสบการณ์ด้านอาหารไฟน์ไดนิ่ง จากร้าน @cote.bangkok เเบบเอ็กซ์คลูซีฟ สัมผัสรสชาติออนิจินัลส่งตรงจากมือเชฟ @maurocolagreco ที่เดินทางมาทำอาหารด้วยตนเองถึงประเทศไทย! เพื่อเป็นการเฉลิมฉลองให้กับร้าน Côte by Mauro Colagreco ที่ได้รับรางวัล 1 ดาวมิชลิน พร้อมเสิร์ฟอาหารจากวัตถุดิบสุดพรีเมียมไม่ว่าจะเป็นเนื้อปลามังก์ฟิช รับประทานคู่กับซุกินี, ถั่วพิตาชิโอเเละหญ้าฝรั่น หรือจะเป็นเมนูจานหลักอย่างบาร์บีคิวหมูดำไอเบริโก เสิร์ฟคู่กับปลาหมึกเเละซอส ‘Pil Pil’ พร้อมเครื่องดื่มรสชาติดี ก่อนจะปิดท้ายด้วยไอศกรีมผักชี ท็อปปิ้งป๊อปคอร์นพาวเดอร์ที่เข้ากันอย่างลงตัว
+          <br>
+          <br>
+          สำหรับแฟนๆ โว้ก ที่สนใจลิ้มรสอาหารไฟน์ไดนิ่ง สามารถไปลองสัมผัสประสบการณ์นี้ได้ที่ร้าน CÔTE by Mauro Colagreco ณ โรงเเรม Capella Bangkok</p>
+        </details>
+       </div>
+      </article>
+      <article class="video-card">
+       <span class="tag">VDO Content / Vogue Thailand</span>
+       <div>
+        <h3>#VogueWeekend พาชิมร้านอาหารจีนตำรับกวางตุ้ง HEI YIN</h3>
+        <a href="https://www.instagram.com/voguethailand/reel/CaJ8JqMjKsn/" target="_blank" rel="noopener noreferrer">Watch the reel <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        <details>
+         <summary>Read original caption</summary>
+         <p>#VogueWeekend พาชิมร้านอาหารจีนตำรับกวางตุ้งร้านใหม่ที่ Gaysorn Village อย่าง HEI YIN จุดเด่นอยู่ที่เมนูและรสชาติสไตล์กวางตุ้งแบบดั้งเดิม ไฮไลต์ที่ไม่ควรพลาดเมื่อมาเยือนไล่ตั้งแต่ เป็ดปักกิ่ง, เป็ดย่างฮ่องกงไม้ลิ้นจี่, หมูแดงคุโรบูตะย่างน้ำผึ้ง, หมูกรอบย่างสไตล์ฮ่องกง และเมนูติ่มซำที่มาในราคาจับต้องได้ พร้อมกับห้องส่วนตัวที่ตกแต่งในสไตล์โมเดิร์น ไปลองกันได้ที่ @GaysornVillage ชั้น 3 #EatatGaysorn</p>
+        </details>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+
+   <!-- Section 04: Personal Projects -->
+   <section id="personal" class="section wrap">
+    <div class="section-head">
+     <div>
+      <span class="section-number">04 / INDEPENDENT IDEAS</span>
+      <h2>Personal Projects<span style="color:var(--accent)">.</span></h2>
+     </div>
+    </div>
+    <div id="personal-grid" class="grid"></div>
+   </section>
+
+   <!-- Section 05: AI Workflow -->
+   <section id="ai" class="section wrap">
+    <div class="section-head">
+     <div>
+      <span class="section-number">05 / PROCESS &amp; PRACTICE</span>
+      <h2>AI Workflow<span style="color:var(--accent)">.</span></h2>
+     </div>
+    </div>
+    <div class="ai-panel">
+     <div class="ai-symbol" aria-hidden="true">AI↗</div>
+     <div>
+      <p class="eyebrow">Personal Project : AI / What’s this?</p>
+      <h3>A smarter loop for writing.</h3>
+      <p>โปรเจ็กต์ AI Workflow ที่เน้นสร้างเอเจนต์เป็นลูปการเขียนงาน ที่ช่วยเพิ่มประสิทธิภาพในการทำงาน ตลอดจนการเพิ่มปริมาณชิ้นงานของตัวเอง โดยสามารถลดเวลาทำงานได้มากถึง 60% ในขณะที่ชิ้นงานยังได้มาตรฐานและคุณภาพใกล้เคียงตามที่ต้องการ</p>
+     </div>
+    </div>
+   </section>
+
+   <!-- Section 06: Contact -->
+   <section id="contact" class="section contact">
+    <div class="wrap contact-content">
+     <div>
+      <span class="section-number">06 / LET’S CONNECT</span>
+      <h2>Contact me<span style="color:#DC8B71">.</span></h2>
+      <p>Have a story in mind? Let’s talk.</p>
+     </div>
+     <div class="contact-list">
+      <div>
+       <span class="contact-label">Cellphone</span><a href="tel:+66638724664">+66 63 872 4664</a>
+      </div>
+      <div>
+       <span class="contact-label">Email</span><a href="mailto:worramate.kh@gmail.com">worramate.kh@gmail.com</a>
+      </div>
+      <div>
+       <span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/worramate-khamngeon-3402b6211" target="_blank" rel="noopener noreferrer">Worramate Khamngeon</a>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+
+  <footer class="footer">
+   <div class="wrap">
+    <span>Worramate Khamngeon · Tle / Whatthetle</span><a href="#home">Back to top ↑</a>
+   </div>
+  </footer>
+
+  <script>
+// Portfolio Data Arrays
+const work=[
+{category:"Wellness",title:"รีวิว BYO DEO PLUS ตัวช่วยเสริมความมั่นใจ เตรียมความพร้อม เสิร์ฟความสดชื่นในทุกกิจกรรม",concept:"หมดกังวลเรื่องกลิ่นกายและกลิ่นปาก! แนะนำ BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ตัวช่วยจัดการกลิ่นไม่พึงประสงค์ คืนความสดชื่นมั่นใจ ติดตามได้ที่ไทยรัฐช็อปปิ้ง",description:"ปัญหาเรื่องกลิ่นไม่พึงประสงค์ไม่ว่าจะเป็นกลิ่นกาย กลิ่นปาก หรือกลิ่นที่ทำให้รู้สึกไม่มั่นใจ เป็นอีกหนึ่งประเด็นที่ทำให้เรารู้สึกกังวลเมื่อต้องอยู่ใกล้คนอื่นๆ โดยปัญหาเหล่านี้สามารถดูแลได้อย่างง่ายดายด้วยอีกหนึ่งทางเลือกอย่าง BYO DEO PLUS อาหารทางเลือกเพื่อสุขภาพ ที่ช่วยในการเสริมความมั่นใจ เตรียมความพร้อมให้เราได้พบเจอผู้คนได้อย่างสดชื่น จะมีความน่าสนใจอย่างไร ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001108"]]},
+{category:"Wellness",title:"10 ชาเขียวญี่ปุ่นแบบซอง ยี่ห้อไหนดี 2025 หอมเข้มข้น เติมความสดชื่น ไม่มีน้ำตาล",concept:"ชาเขียว เป็นอีกหนึ่งทางเลือกเพื่อคนรักสุขภาพ ช่วยในการดูแลร่างกาย ตลอดจนการเพิ่มความสดชื่นให้กับร่างกาย แต่นอกจากนี้ชาเขียวยังช่วยอะไรได้อีก ติดตามได้ที่นี่",description:"ชาเขียวญี่ปุ่น ถือเป็นเครื่องดื่มอีกหนึ่งประเภทที่ได้รับความนิยมทั้งในกลุ่มคนรักชาเขียวและกลุ่มคนดูแลสุขภาพ ใครที่กำลังมองหาเครื่องดื่มยามว่างที่ช่วยเพิ่มความสดชื่นและดีต่อสุขภาพ การเลือกดื่มชาเขียวญี่ปุ่นเป็นอีกทางเลือกที่น่าสนใจอยู่ไม่น้อย",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000597"]]},
+{category:"Beauty",title:"รีวิวคุชชั่น Cathy Doll One Tap Cover Matte และ Cathy Doll Not Too Matte Slide ตบผิวเป๊ะ ลากผิวโกลว์",concept:"รีวิว 2 คุชชั่น Cathy Doll สูตรล่าสุด ตอบโจทย์ทั้งคนชอบผิวแมตต์และกึ่งแมตต์ ติดตามได้ที่นี่",description:"คุชชั่นถือเป็นบิวตี้ไอเทมที่ได้รับความนิยมเสมอมา เพราะให้การปกปิดผิวที่ดี ใช้งานง่าย ประหยัดเวลาและพกพาได้สะดวก ปัจจุบันมีให้เลือกหลายยี่ห้อและหลายสูตร โดยในบทความนี้ไทยรัฐช็อปปิ้งขอหยิบเอาคุชชั่น Cathy Doll 2 สูตรล่าสุดอย่าง Cathy Doll One Tap Cover Matte Cushion และ Cathy Doll Not Too Matte Slide Cushion มารีวิวกันแบบเจาะลึก จะมีอะไรน่าสนใจบ้าง ติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/beauty-and-personal-care/1000779"]]},
+{category:"Beauty",title:"AHA BHA คืออะไร ตัวช่วยผลัดเซลล์ผิว เผยผิวดูกระจ่างใส พร้อมแนะนำ 10 สกินแคร์น่าซื้อ",concept:"ช่วงที่ผ่านมาเทรนด์การผลัดเซลล์ผิวด้วย AHA BHA ได้รับความสนใจเป็นอย่างมาก แต่บางคนอาจจะยังไม่รู้จักสารสำคัญเหล่านี้ดี บทความนี้จึงพาคนอ่านไปลงรายละเอียดเกี่ยวกับสารดังกล่าวกันให้มากขึ้น",description:"ปัญหาเรื่องรอยสิว ผิวหน้าไม่กระจ่างใส ดูไม่เรียบเนียน อาจเป็นอีกหนึ่งปัญหาที่กวนใจใครหลายคน โดยหนึ่งในวิธียอดนิยมที่ช่วยดูแลปัญหาเหล่านี้นั้นคือ “การผลัดเซลล์ผิว” หรือการขจัดเซลล์ผิวที่เสื่อมสภาพแล้ว เพื่อให้ผิวหน้ากลับมาดูกระจ่างใส สุขภาพดีอีกครั้ง ซึ่งสารสำคัญที่ช่วยในกระบวนการผลัดเซลล์ผิวเราอาจต้องพูดถึงสารอย่าง AHA และ BHA ที่มักผสมอยู่ในผลิตภัณฑ์ช่วยผลัดเซลล์ผิวต่างๆ แต่สารทั้งสองชนิดคืออะไร บทความนี้ไทยรัฐช็อปปิ้งรวบรวมมาให้แล้ว",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000611"]]},
+{category:"Wellness",title:"ไร้กังวลกลิ่นกาย! รู้จัก “สารสกัดลูกพลับญี่ปุ่น” ตัวช่วยเสริมความมั่นใจ จัดการปัญหากลิ่นไม่พึงประสงค์",concept:"บทความเน้นสร้างความรู้ความเข้าใจเกี่ยวกับการ “สารสกัดลูกพลับญี่ปุ่น” ว่ามีประโยชน์อย่างไรบ้าง และมีความน่าสนใจ ตลอดจนผลงานวิจัยที่ช่วยสร้างคุณค่าให้สารสกัดนี้",description:"ปัญหาเรื่องกลิ่นกายไม่พึงประสงค์ กลิ่นปาก หรือกลิ่นแก่ เป็นอีกหนึ่งข้อกังวลใจของใครหลายๆ คน โดยเฉพาะคนที่ต้องพบปะผู้คนเป็นประจำอาจรู้สึกไม่สดชื่นและไม่มั่นใจได้ง่าย บทความนี้จะชวนทุกคนมาทำความเข้าใจว่าปัญหาเหล่านี้เกิดขึ้นได้อย่างไร",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-wellness/1001171"]]},
+{category:"Beauty",title:"เปิดเคล็ด(ไม่)ลับ ให้ผิวแลดูสวยและกระจ่างใสครบ 6 มิติ ไปกับ ‘Clarifique Pro-Solution’ จาก LANCÔME",concept:"โว้กบิวตี้พาเปิดไอเท็มชิ้นล่าสุดจาก LANCÔME พร้อมรังสรรค์ผิวหน้าให้เเลดูกระจ่างใสครบ 6 มิติ",description:"การมีผิวหน้าสุขภาพดี เป็นหนึ่งในเป้าหมายที่ใครหลายคนต่างต้องการพิชิต ทว่าเส้นทางแห่งการดูแลและการบำรุงเพื่อให้ได้ผิวหน้าที่พึงพอใจนั้นอาจไม่ง่ายดายนัก ไม่ว่าจะเป็นการต่อสู้กับมลภาวะที่ต้องพบเจอในแต่ละวัน การปรับเปลี่ยนไลฟ์สไตล์ที่อาจต้องใช้เวลา ตลอดจนการเลือกใช้สกินแคร์ที่ได้รับมาตรฐานและเหมาะกับผิวหน้าของเราอย่างแท้จริง ครั้งนี้โว้กบิวตี้เลยอาสาพาแฟนๆ ไปเปิดอีกหนึ่งเคล็ด(ไม่)ลับ ที่ช่วยเผยผิวหน้าที่เปล่งปลั่ง ดูสุขภาพดี ทั้งยังเพิ่มความกระจ่างใสครบทั้ง 6 มิติ กับ “Clarifique Pro-Solution” ไอเท็มชิ้นใหม่ล่าสุดจาก LANCÔME",links:[["Read Full Article","https://vogue.co.th/beauty/article/lancome-clarifique-pro-solution-6d-brightening"]]},
+{category:"Food",title:"#VogueFoodGuide เปิด 7 เมนูของว่างสุดคลีน เอาใจเหล่าคนรักการกินพร้อมสุขภาพที่ดี!",concept:"#VogueFoodGuide พบกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",description:"เทรนด์การรับประทานอาหารที่ยังคงมาเเรงเเละได้รับความนิยมในปัจจุบัน เราคงต้องยกให้ “อาหารคลีน” เป็นหนึ่งในลิสต์อันดับต้นๆ ของใครหลายคน โดยเฉพาะคนที่กำลังดูเเลรูปร่างให้เป็นไปตามความต้องการ การรับประทานอาหารคลีนที่ปราศจากสารปรุงเเต่งที่ไม่จำเป็นจึงเป็นทางเลือกที่น่าสนใจ เเละในครั้งนี้ #VoueFoodGuide จึงพาแฟนๆ และคนรักการกินมาลิ้มลองกับ 7 เมนูอาหารว่างแบบคลีนๆ ที่สามารถกินเล่นได้ ทั้งยังไม่ทำลายสุขภาพอีกด้วย",links:[["Read Full Article","https://vogue.co.th/article/vogue-food-guide-clean-food"]]},
+{category:"Travel",title:"10 ที่เที่ยวเชียงใหม่ 2568 เที่ยวไหนดี รับลมหนาว สัมผัสธรรมชาติ กิจกรรมสนุก",concept:"รวมโลเคชั่นน่าเที่ยวในจังหวัดเชียงใหม่ ครบทุกสไตล์ ไม่ว่าจะเป็นการท่องเที่ยวเชิงวัฒนธรรม ธรรมชาติ วิถีชีวิต และอื่นๆ พร้อมแนะนำแพ็กเกจที่น่าสนใจ",description:"“เชียงใหม่” เป็นอีกหนึ่งหมุดหมายที่หลายคนมักเลือกเดินทางไปท่องเที่ยวโดยเฉพาะในช่วงท้ายปี เพราะมีลมหนาว ธรรมชาติ และกิจกรรมสนุกๆ มากมาย บทความนี้รวบรวม 10 ที่เที่ยวเชียงใหม่ สถานที่น่าเที่ยว กิจกรรมน่าสนใจ สัมผัสธรรมชาติ พร้อมแพ็กเกจท่องเที่ยวสุดคุ้มค่า",links:[["Read Full Article","https://www.thairath.co.th/shopping/travel/1000785"]]},
+{category:"Beauty",title:"10 แชมพูลดผมร่วง ยี่ห้อไหนดี 2025 บำรุงเส้นผมให้แข็งแรง กระตุ้นการงอกใหม่ของเส้นผม",concept:"แนะนำแชมพูลดผมร่วง ที่ตอบโจทย์กับปัญหาของกลุ่มคนที่มีปัญหาเรื่องผมขาดร่วง ไม่ว่าจะเกิดจากการโดนความร้อน หรือการทำเคมีต่างๆ",description:"ปัญหาผมขาดร่วง ยังเป็นอีกหนึ่งปัญหาผมที่กวนใจใครหลายคน ซึ่งสามารถเกิดได้จากหลายสาเหตุไม่ว่าจะเป็นเส้นผมอ่อนแอ เปราะบางขาดง่าย หรือปัญหาจากมลภาวะภายนอกที่ทำร้ายหนังศีรษะและเส้นผม บทความนี้ไทยรัฐช็อปปิ้งขอแนะนำ 10 แชมพูลดผมร่วง ยี่ห้อไหนดี ช่วยบำรุงรากผมและเส้นผมให้แข็งแรง ทำความสะอาดได้อย่างอ่อนโยน จะมียี่ห้อไหนบ้างติดตามได้ที่นี่",links:[["Read Full Article","https://www.thairath.co.th/shopping/health-and-beauty/1000365"]]}
+];
+
+const social=[
+{category:"Lifestyle",title:"#TopList ไอเดียของขวัญวาเลนไทน์ให้ผู้ชาย ของขวัญเติมรัก พิชิตใจหนุ่มคนโปรด",concept:"วาเลนไทน์ใกล้เข้ามาแล้ว ใครที่กำลังมองหาของขวัญวาเลนไทน์ให้ผู้ชาย เอาไปเซอร์ไพรส์แฟนหนุ่ม แต่ยังไม่มีไอเดียในใจ เราคัดมาให้แล้วที่นี่",description:"วันวาเลนไทน์จัดเป็นอีกหนึ่งเทศกาลสุดโรแมนติกที่หลายคนจะได้ใช้โอกาสนี้มอบของขวัญชิ้นพิเศษให้แก่กัน และสำหรับในปี 2026 นี้ สาวๆ คนไหนยังไม่รู้จะซื้ออะไรให้หนุ่มคนพิเศษ ไทยรัฐช็อปปิ้งคัดสรรมาให้แล้วกับ 20 ของขวัญวาเลนไทน์ให้ผู้ชาย ซื้ออะไรดี ไอเดียเลือกซื้อของขวัญ ช่วยเติมรักให้หวานฉ่ำ ติดตามได้ที่นี่",links:[["Article","https://www.thairath.co.th/shopping/others/1000918"],["Instagram","https://www.instagram.com/p/DUYIvIuAvKt"],["Facebook","https://www.facebook.com/share/p/1NRwvPR8Qq/"]]},
+{category:"Beauty",title:"#TopList รวม 10 ออยล์ทาผิว ยี่ห้อไหนดี 2569 เนื้อบางเบา กลิ่นหอม บำรุงผิวให้ฉ่ำโกลว์",concept:"Body Oil ตัวไหนเริ่ด เนื้อบางเบา ทาแล้วผิวชุ่มชื้น ดูฉ่ำโกลว์ มีกลิ่นหอมอ่อนๆ ติดผิว ไทยรัฐช็อปปิ้งคัดเลือกตัวเด็ดมาให้แล้ว~ ใครมีปัญหาผิวแตกลาย หรือผิวแห้งมาก ใช้ครีมบำรุงผิวตัวไหนก็เอาไม่อยู่ ต้องลองด่วน!",description:"ออยล์ทาผิวหรือ Body Oil มีส่วนผสมของน้ำมันจากธรรมชาติ เช่น น้ำมันโรสฮิป, น้ำมันอาร์แกน, น้ำมันแมคคาเดเมีย ซึ่งน้ำมันเหล่านี้มักอุดมไปด้วยวิตามินที่มีประโยชน์กับผิวหนัง มีส่วนช่วยบำรุงและกักเก็บความชุ่มชื้นให้ผิว ลดปัญหาผิวแห้งกร้านและผิวแตกลายได้",links:[["Article","https://www.thairath.co.th/shopping/beauty/1000890"],["Instagram","https://www.instagram.com/p/DUSBSRrDePn"],["Facebook","https://www.facebook.com/share/p/196B8mntRR/"]]},
+{category:"Wellness",title:"#Review Swisse Multivitamin With Folic Acid ตัวช่วยบำรุงสุขภาพองค์รวม",concept:"แนะนำอีกหนนึ่งอาหารทางเลือกรับเทรนด์ Longevity Life อย่าง “Swisse Ultivite Multivitamin With Folic Acid” วิตามินรวมที่มาพร้อมสารสกัดจากธรรมชาติ ช่วยดูแลร่างกายแบบองค์รวม ครบทั้งผม เล็บและผิว",description:"ปัจจุบันเรียกได้ว่าเรากำลังเข้าสู่ยุคที่หลายๆ คนให้ความสำคัญกับ “Longevity Life” หรือการมีชีวิตที่ยืนยาวพร้อมกับการมีสุขภาพที่ดี ทำให้หลายๆ ผลิตภัณฑ์ทางเลือกเพื่อสุขภาพได้รับความนิยมมากยิ่งขึ้น ซึ่งในบทความ #ShortReview นี้ เราก็จะพาไปทำความรู้จักกับอาหารเสริมทางเลือกอีกหนึ่งสูตร ที่ช่วยเติมเต็มสารอาหารให้ร่างกาย พร้อมดูแลสุขภาพแบบองค์รวมอย่าง Swisse Ultivite Multivitamin With Folic Acid",links:[["Article","https://www.thairath.co.th/shopping/beauty-and-personal-care/1000907"],["Instagram","https://www.instagram.com/p/DUA2qprCKNc"],["Facebook","https://www.facebook.com/share/p/1PskZ88sh6/"]]},
+{category:"Beauty",title:"#Review รีวิวคุชชั่น Cathy Doll คุชชั่น 2 สูตร ตบคุมมัน-ลากผิวโกลว์",concept:"รีวิวคุชชั่น Cathy Doll One Tap Cover Matte Cushion และ Cathy Doll Not Too Matte Slide Cushion ที่ออกแบบมาให้ตอบโจทย์ทั้งการแต่งหน้า Full Coverage และ Natural Look",description:"คุชชั่นถือเป็นบิวตี้ไอเทมที่ได้รับความนิยมเสมอมา เพราะให้การปกปิดผิวที่ดี ใช้งานง่าย ประหยัดเวลาและพกพาได้สะดวก ปัจจุบันมีให้เลือกหลายยี่ห้อและหลายสูตร โดยในบทความนี้ไทยรัฐช็อปปิ้งขอหยิบเอาคุชชั่น Cathy Doll 2 สูตรล่าสุดอย่าง Cathy Doll One Tap Cover Matte Cushion และ Cathy Doll Not Too Matte Slide Cushion มารีวิวกันแบบเจาะลึก จะมีอะไรน่าสนใจบ้าง ติดตามได้ที่นี่",links:[["Article","https://www.thairath.co.th/shopping/beauty-and-personal-care/1000779"],["Instagram","https://www.instagram.com/p/DRzBQX_kSyi"],["Facebook","https://www.facebook.com/share/p/19Rao7fqra/"]]},
+{category:"Experience",title:"#Review Jurassic World : The Experience Bangkok ย้อนรอยสู่ยุคไดโนเสาร์",concept:"ไทยรัฐช็อปปิ้งพาทัวร์ Jurassic World : The Experience Bangkok ครบทุกมุม รีวิวจัดเต็ม คุ้มค่าไหม ติดตามได้ที่นี่",description:"#EditorsPick ใกล้วันหยุดยาวแบบนี้ ใครที่กำลังวางแผนพาครอบครัวหรือนัดเพื่อนไปเที่ยว แต่ยังไม่มีโลเคชั่นในใจ เราขอแนะนำ ‘Jurassic World : The Experience Bangkok’ กิจกรรมที่จะพาเราย้อนเวลาไปสัมผัสกับความน่าเกรงขามของเหล่าสิ่งมีชีวิตจากยุคดึกดำบรรพ์ ผ่านรูปแบบ Imersive Experience ที่มอบประสบการณ์แปลกใหม่ และตื่นตาต่นใจกว่าที่เคย",links:[["Article","https://www.thairath.co.th/shopping/travel/1000831"],["Instagram","https://www.instagram.com/p/DSOl4bkkUK6/"],["Facebook","https://www.facebook.com/share/p/14vyoZKGn8p/"]]},
+{category:"Experience",title:"#Review นวดออฟฟิศซินโดรม ที่ The Oasis Spa สุขุมวิท 31 นวดผ่อนคลายร่างกาย ในสวนลับกลางกรุง!",concept:"#EditorsPick เอาใจคนทำงานกับแพ็กเกจนวดออฟฟิศซินโดรม จาก The Oasis Spa สุขุมวิท 31 นวดผ่อนคลาย ปล่อยใจชิลๆ ในสวนลับกลางกรุง",description:"ช่วงท้ายปีแบบนี้หลายๆ คน อาจรู้สึกเหนื่อยล้าจากการทำงาน หรือบางคนอาจรู้สึกเมื่อยและไม่สบายตัว บทความนี้ไทยรัฐช็อปปิ้ง ขอพาทุกคนไปเปิดประสบการณ์การนวดออฟฟิศซินโดรมกันที่ The Oasis Spa สุขุมวิท 31 ในแพ็กเกจ Deep Calm Recovery การนวดที่ช่วยผ่อนคลายร่างกายจากความเครียด ความเมื่อยล้าในการทำงาน พร้อมด้วยบรรยากาศที่สดชื่น ช่วยให้เราได้พักผ่อนทั้งกายและใจอย่างแท้จริง",links:[["Article","https://www.thairath.co.th/shopping/beauty/1000879"],["Instagram","https://www.instagram.com/p/DSbW-96joNh"],["Facebook","https://www.facebook.com/share/p/1A5dgjkEof/"]]}
+];
+
+const personal=[
+{category:"Fashion",title:"Meditation in Motion แคมเปญรสพระธรรมจาก Puma India",concept:"นำเสนอคอลเลกชั่นใหม่จาก Puma ที่หยิบเอาความสร้างสรรค์มาผสานเข้ากับชีวิตประจำของเหล่าพระสงฆ์ จนได้ภาพที่แปลกตาทั้งสตรีทและน่าเคารพ",description:"หนึ่งในแคมเปญที่สร้างว้าวแฟกเตอร์ให้กับโลกแฟชั่นในช่วงวันที่ผ่านมา เราคงต้องพูดถึงผลงานของ @pumaindia ที่สร้างปรากฎการณ์การคอแลบอเรชั่นระหว่างรองเท้า Deviate PURE NITRO และเหล่าพระสงฆ์จากวัดทิกเซย์ ผ่านแคมเปญที่ชื่อว่า “Meditation in Motion”",links:[["TikTok","https://www.tiktok.com/@clubdisais.th/photo/7681346940474264850"],["Instagram","https://www.instagram.com/p/Dc1PATsmUDg/"]]},
+{category:"Entertainment",title:"S&X ซีรี่ส์เซ็กส์ไม่เน้นเร่าร้อน แต่เน้นเล่าถึงปัญหาทางเพศที่ไม่มีใครไม่กังวล",concept:"แนะนำซีรี่ส์ญี่ปุ่นดรามาเรื่องใหม่ ที่ตีแผ่เรื่องราวของความสัมพันธ์ สุขภาพจิต และเซ็กส์ที่ไม่มีใครไม่กังวล",description:"@netflix เสิร์ฟซีรี่ส์น้ำดีอีกหนึ่งเรื่องอย่าง S&X (SとX) เจแปนดรามาที่ชวนเราทำความเข้าใจกับปัญหาต่างๆ ของเซ็กส์ที่อาจไม่เล็กอย่างที่คิด ไม่ว่าจะเป็นการเสพติดการช่วยตัวเอง หลงใหลในเซ็กส์ของโลกเสมือน ตลอดจนพฤติกรรมการแอบถ่ายที่อาจเป็นหนึ่งในโรคทางจิตเวทที่ควรได้รับการรักษา แล้วซีรี่ส์เรื่องนี้จะมีอะไรให้เราได้ตกตะกอนบ้าง สามารถติดตามได้พร้อมกันที่นี่",links:[["TikTok","https://www.tiktok.com/@clubdisais.th/photo/7678651188220267784"],["Instagram","https://www.instagram.com/p/Dcih9viGWIQ/"]]},
+{category:"Culture",title:"ชวนทำความรู้จักเทรนด์พิลึก ‘Pheromone Maxxing’ เมื่อการปล่อยตัวเหม็นสาบกลายมาเป็นการเพิ่มความมั่นใจ",concept:"เปิดอีกหนึ่งเทรนด์อย่าง Pheromone Maxxing เมื่อเรื่องราวของกลิ่นกายตามธรรมชาติ ถูกหยิบขึ้นมาเป็นเคล็ดลับในการมัดใจคู่เดทของหนุ่มๆ",description:"ในไม่กี่วันที่ผ่านมาเราต่างเห็นคำว่า ’Pheromone Maxxing’ อยู่บนหน้าฟีดกันบ่อยครั้ง โดยเทรนด์นี้เกิดจากการที่หนุ่มๆ บนโลกออนไลน์ได้ปรับเอาแนวคิดอย่าง Looksmaxxing มาใช้ในเรื่องกลิ่น โดยเป็นการงดการอาบน้ำ ทาโรลออน หรือฉีดน้ำหอม ก่อนไปออกเดท เพราะเชื่อว่ากลิ่นกายตามธรรมชาตินั้นจะช่วยเพิ่มเสน่ห์และมัดใจคู่เดทได้ดีกว่า",links:[["TikTok","https://www.tiktok.com/@clubdisais.th/photo/7680444593199992082"],["Instagram","https://www.instagram.com/p/Dcu-MheGT4-/"]]}
+];
+
+function escapeHTML(s){
+  return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+// GitHub Repository Base URL for Automatic Image Naming System
+const GITHUB_BASE = "https://github.com/Worramate-kh/portfolio/blob/main/";
+
+// Fallback Stock Images (Displayed until articleX.png / socialX.png / personalX.png are uploaded)
+const articleImages={
+"work-grid":[
+["https://github.com/Worramate-kh/portfolio/blob/main/work1.png?raw=true","ภาพปกรีวิว BYO DEO Plus พร้อมผลิตภัณฑ์ซองสีส้มและข้อความรีวิวบนพื้นหลังสีแดง"],
+["https://images.pexels.com/photos/35042573/pexels-photo-35042573.jpeg?auto=compress&cs=tinysrgb&w=800","Traditional Japanese teapot and cup of green tea on a wooden table."],
+["https://images.pexels.com/photos/14535055/pexels-photo-14535055.jpeg?auto=compress&cs=tinysrgb&w=800","Open golden compact foundation on a white background showcasing makeup elegance."],
+["https://images.pexels.com/photos/8100691/pexels-photo-8100691.jpeg?auto=compress&cs=tinysrgb&w=800","Elegant glass skincare bottles with labels on a textured fabric, perfect for cosmetic branding and product display."],
+["https://images.pexels.com/photos/34485902/pexels-photo-34485902.jpeg?auto=compress&cs=tinysrgb&w=800","A vibrant collection of persimmons arranged in a flat lay with natural light."],
+["https://images.pexels.com/photos/4857813/pexels-photo-4857813.jpeg?auto=compress&cs=tinysrgb&w=800","Flat lay of eucalyptus branch and serum bottle on marble surface, perfect for skincare themes."],
+["https://images.pexels.com/photos/28354485/pexels-photo-28354485.jpeg?auto=compress&cs=tinysrgb&w=800","A delicious and healthy bowl of energy balls made with nuts and dates, perfect for a nutritious snack."],
+["https://images.pexels.com/photos/2166553/pexels-photo-2166553.jpeg?auto=compress&cs=tinysrgb&w=800","Beautiful sunrise at a temple in Chiang Mai, Thailand"],
+["https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800","Hands holding a hairbrush with healthy hair care aesthetic"]],
+"social-grid":[
+["https://images.pexels.com/photos/11165819/pexels-photo-11165819.jpeg?auto=compress&cs=tinysrgb&w=800","Brown gift box with red ribbon surrounded by hearts on a dark stone background."],
+["https://images.pexels.com/photos/19572632/pexels-photo-19572632.jpeg?auto=compress&cs=tinysrgb&w=800","Stylish flat lay showcasing beauty products with oils, jade roller, and leaves for a natural skincare routine."],
+["https://images.pexels.com/photos/29041993/pexels-photo-29041993.jpeg?auto=compress&cs=tinysrgb&w=800","Top view of multivitamin bottle and pills on white surface with pink towel."],
+["https://images.pexels.com/photos/12678574/pexels-photo-12678574.jpeg?auto=compress&cs=tinysrgb&w=800","Amuse makeup cushion displayed with green leaves and natural light on a wooden surface."],
+["https://images.pexels.com/photos/34522436/pexels-photo-34522436.jpeg?auto=compress&cs=tinysrgb&w=800","A towering dinosaur skeleton displayed in a grand museum setting, showcasing intricate architecture."],
+["https://images.pexels.com/photos/6628520/pexels-photo-6628520.jpeg?auto=compress&cs=tinysrgb&w=800","Tranquil massage room setup with natural light from large windows, perfect for relaxation."]],
+"personal-grid":[
+["https://images.pexels.com/photos/15242186/pexels-photo-15242186.jpeg?auto=compress&cs=tinysrgb&w=800","Two hands holding stylish sneakers against a vibrant green studio backdrop."],
+["https://images.pexels.com/photos/16249318/pexels-photo-16249318.jpeg?auto=compress&cs=tinysrgb&w=800","A dramatic portrait of a person next to vintage TVs displaying static with purple lighting."],
+["https://images.pexels.com/photos/13767417/pexels-photo-13767417.jpeg?auto=compress&cs=tinysrgb&w=800","A stunning close-up of a perfume bottle surrounded by smoke, creating a mysterious vibe."]]
+};
+
+// Smart Image Fallback Handler: tries GitHub .png -> GitHub .jpg -> Stock Fallback
+function handleCardImgError(img){
+  const step = Number(img.dataset.step || 0);
+  const baseName = img.dataset.basename;
+  if(step === 0){
+    img.dataset.step = "1";
+    img.src = `${GITHUB_BASE}${baseName}.jpg?raw=true`;
+  } else if(step === 1){
+    img.dataset.step = "2";
+    img.src = img.dataset.fallback;
+  } else {
+    img.onerror = null;
+    img.src = "https://placehold.co/800x450/242429/C9C8C7?text=Preview";
+  }
+}
+
+// Render Cards
+function renderCards(items,gridId){
+  const prefixMap = {"work-grid":"article", "social-grid":"social", "personal-grid":"personal"};
+  const prefix = prefixMap[gridId];
+  document.getElementById(gridId).innerHTML=items.map((item,i)=>{
+    const [fallbackSrc,alt]=articleImages[gridId][i];
+    const baseName = `${prefix}${i+1}`;
+    const githubPng = `${GITHUB_BASE}${baseName}.png?raw=true`;
+    return `<article class="card" data-category="${escapeHTML(item.category)}">
+      <div class="card-top"><span class="tag">${escapeHTML(item.category)}</span></div>
+      <span class="card-image-space" aria-hidden="true"></span>
+      <img id="${gridId}-image-${i+1}" class="card-image" src="${escapeHTML(githubPng)}" data-basename="${escapeHTML(baseName)}" data-fallback="${escapeHTML(fallbackSrc)}" onerror="handleCardImgError(this)" alt="${escapeHTML(alt)}" loading="lazy" width="800" height="450">
+      <h3>${escapeHTML(item.title)}</h3>
+      <details>
+        <summary>View project details${gridId==="work-grid"?`<a class="article-arrow" href="${escapeHTML(item.links[0][1])}" target="_blank" rel="noopener noreferrer" aria-label="Open ${escapeHTML(item.title)} on the landing site" onclick="event.stopPropagation()">↗</a>`:""}</summary>
+        <div class="detail-body">
+          <strong>Concept</strong>
+          <p class="concept">${escapeHTML(item.concept)}</p>
+          <strong>Short Description</strong>
+          <p class="description">${escapeHTML(item.description)}</p>
+          <div class="links">${item.links.map(([name,url])=>`<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(name)} ↗</a>`).join("")}</div>
+        </div>
+      </details>
+    </article>`;
+  }).join("");
+}
+
+// Category Filters
+function setupFilters(items,filterId,gridId){
+  const container=document.getElementById(filterId),categories=["All",...new Set(items.map(x=>x.category))];
+  container.innerHTML=categories.map((cat,i)=>`<button type="button" class="filter ${i===0?"active":""}" data-filter="${escapeHTML(cat)}" aria-pressed="${i===0}">${escapeHTML(cat)}</button>`).join("");
+  container.addEventListener("click",e=>{
+    const btn=e.target.closest("button");
+    if(!btn)return;
+    container.querySelectorAll("button").forEach(b=>{
+      const active=b===btn;
+      b.classList.toggle("active",active);
+      b.setAttribute("aria-pressed",String(active));
+    });
+    document.querySelectorAll(`#${gridId} .card`).forEach(card=>card.hidden=btn.dataset.filter!=="All"&&card.dataset.category!==btn.dataset.filter);
+  });
+}
+
+renderCards(work,"work-grid");
+renderCards(social,"social-grid");
+renderCards(personal,"personal-grid");
+setupFilters(work,"work-filters","work-grid");
+setupFilters(social,"social-filters","social-grid");
+if(window.lucide) lucide.createIcons();
+
+// Interactive Portrait Scratch-Off Canvas
+(function(){
+ const canvas=document.getElementById('portrait-scratch'), ctx=canvas.getContext('2d');
+ let last=null, revealed=false; const strokes=[];
+ function paint(){
+  const rect=canvas.getBoundingClientRect(), dpr=window.devicePixelRatio||1;
+  if(!rect.width||!rect.height)return;
+  canvas.width=Math.round(rect.width*dpr);canvas.height=Math.round(rect.height*dpr);
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+  if(revealed)return;
+  ctx.globalCompositeOperation='source-over';ctx.fillStyle='#909096';ctx.fillRect(0,0,rect.width,rect.height);
+  ctx.fillStyle='#e9e9ec';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='800 '+Math.min(21,Math.max(14,rect.width*.06))+'px "Manrope", sans-serif';
+  ctx.fillText('scratch to see me!',rect.width/2,rect.height/2);
+  strokes.forEach(s=>erase(s,rect.width,rect.height));
+ }
+ function erase(s,w,h){
+  const x=s.x*w,y=s.y*h,px=s.px*w,py=s.py*h;
+  ctx.globalCompositeOperation='destination-out';ctx.lineCap='round';ctx.lineJoin='round';ctx.lineWidth=Math.max(34,w*.16);
+  ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(x,y);ctx.stroke();
+  ctx.beginPath();ctx.arc(x,y,ctx.lineWidth/2,0,Math.PI*2);ctx.fill();
+  ctx.globalCompositeOperation='source-over';
+ }
+ function scratch(e){
+  if(revealed|| (e.pointerType!=='mouse' && e.buttons===0))return;
+  const r=canvas.getBoundingClientRect(),p={x:Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),y:Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))};
+  const s={...p,px:last?last.x:p.x,py:last?last.y:p.y};strokes.push(s);erase(s,r.width,r.height);last=p;
+ }
+ canvas.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')canvas.setPointerCapture(e.pointerId);last=null;scratch(e)});
+ canvas.addEventListener('pointermove',scratch);
+ canvas.addEventListener('pointerleave',()=>last=null);
+ canvas.addEventListener('pointerup',()=>last=null);
+ canvas.addEventListener('pointercancel',()=>last=null);
+ canvas.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();revealed=true;ctx.clearRect(0,0,canvas.width,canvas.height);canvas.setAttribute('aria-label','Worramate’s portrait revealed');}});
+ new ResizeObserver(paint).observe(canvas);document.fonts.ready.then(paint);
+})();
+  </script>
+ </body>
+</html>
